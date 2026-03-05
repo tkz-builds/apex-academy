@@ -1,0 +1,3738 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Apex Academy Addis Ababa | English & Mathematics Excellence | Grade 6–12</title>
+  <meta name="description"
+    content="Apex Academy — Addis Ababa's premier structured English & Mathematics academy for Grade 6–12. Hybrid learning, exam preparation, monthly analytics reports. Enroll in Betel today.">
+  <meta name="keywords"
+    content="English tutor Addis Ababa, Math tutor Betel, Grade 12 exam preparation Ethiopia, English academy Addis Ababa, mathematics tutoring Ethiopia, hybrid learning academy Addis Ababa">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link
+    href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,600;0,700;1,400&family=DM+Sans:wght@300;400;500;600&family=DM+Mono:wght@400;500&display=swap"
+    rel="stylesheet">
+  <style>
+    :root {
+      --navy: #0B1C2E;
+      --navy-mid: #152B44;
+      --navy-light: #1E3D5C;
+      --gold: #C8972A;
+      --gold-light: #E8B84B;
+      --gold-pale: #F5E6C0;
+      --cream: #FAF7F2;
+      --white: #FFFFFF;
+      --text: #1A2B3C;
+      --text-muted: #5A7080;
+      --border: rgba(11, 28, 46, 0.10);
+      --shadow: 0 4px 32px rgba(11, 28, 46, 0.10);
+      --shadow-lg: 0 16px 64px rgba(11, 28, 46, 0.15);
+      --radius: 4px;
+      --radius-lg: 8px;
+    }
+
+    *,
+    *::before,
+    *::after {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      font-family: 'DM Sans', sans-serif;
+      color: var(--text);
+      background: var(--cream);
+      line-height: 1.7;
+      overflow-x: hidden;
+    }
+
+    /* ─── TYPOGRAPHY ─── */
+    h1,
+    h2,
+    h3,
+    h4 {
+      font-family: 'Cormorant Garamond', serif;
+      line-height: 1.2;
+      color: var(--navy);
+    }
+
+    h1 {
+      font-size: clamp(2.8rem, 6vw, 5rem);
+      font-weight: 700;
+    }
+
+    h2 {
+      font-size: clamp(2rem, 4vw, 3rem);
+      font-weight: 600;
+    }
+
+    h3 {
+      font-size: clamp(1.4rem, 2.5vw, 1.9rem);
+      font-weight: 600;
+    }
+
+    h4 {
+      font-size: 1.2rem;
+      font-weight: 600;
+    }
+
+    p {
+      font-size: 1rem;
+      color: var(--text-muted);
+      line-height: 1.8;
+    }
+
+    .eyebrow {
+      font-family: 'DM Mono', monospace;
+      font-size: 0.72rem;
+      letter-spacing: 0.18em;
+      text-transform: uppercase;
+      color: var(--gold);
+      display: block;
+      margin-bottom: 0.75rem;
+    }
+
+    /* ─── LAYOUT ─── */
+    .container {
+      max-width: 1160px;
+      margin: 0 auto;
+      padding: 0 2rem;
+    }
+
+    .container-wide {
+      max-width: 1400px;
+      margin: 0 auto;
+      padding: 0 2rem;
+    }
+
+    section {
+      padding: 6rem 0;
+    }
+
+    .grid-2 {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 4rem;
+      align-items: center;
+    }
+
+    .grid-3 {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 2rem;
+    }
+
+    .grid-4 {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 1.5rem;
+    }
+
+    @media (max-width: 1024px) {
+      .grid-2 {
+        gap: 3rem;
+      }
+
+      .container {
+        padding: 0 1.5rem;
+      }
+    }
+
+    @media (max-width: 768px) {
+
+      .grid-2,
+      .grid-3 {
+        grid-template-columns: 1fr;
+        gap: 2.5rem;
+      }
+
+      .grid-4 {
+        grid-template-columns: 1fr 1fr;
+        gap: 1.5rem;
+      }
+
+      section {
+        padding: 4.5rem 0;
+      }
+
+      .container {
+        padding: 0 1.25rem;
+      }
+    }
+
+    @media (max-width: 480px) {
+      .grid-4 {
+        grid-template-columns: 1fr;
+      }
+
+      h1 {
+        font-size: 2.5rem;
+      }
+
+      h2 {
+        font-size: 1.8rem;
+      }
+
+      section {
+        padding: 3.5rem 0;
+      }
+    }
+
+    /* ─── BUTTONS ─── */
+    .btn {
+      display: inline-block;
+      padding: 0.85rem 2.2rem;
+      font-family: 'DM Sans', sans-serif;
+      font-size: 0.88rem;
+      font-weight: 600;
+      letter-spacing: 0.05em;
+      text-decoration: none;
+      border: none;
+      cursor: pointer;
+      transition: all 0.25s ease;
+      border-radius: var(--radius);
+    }
+
+    .btn-primary {
+      background: var(--gold);
+      color: var(--navy);
+    }
+
+    .btn-primary:hover {
+      background: var(--gold-light);
+      transform: translateY(-2px);
+      box-shadow: 0 8px 24px rgba(200, 151, 42, 0.35);
+    }
+
+    .btn-outline {
+      background: transparent;
+      color: var(--white);
+      border: 1.5px solid rgba(255, 255, 255, 0.5);
+    }
+
+    .btn-outline:hover {
+      border-color: var(--gold);
+      color: var(--gold);
+    }
+
+    .btn-dark {
+      background: var(--navy);
+      color: var(--white);
+    }
+
+    .btn-dark:hover {
+      background: var(--navy-light);
+      transform: translateY(-2px);
+      box-shadow: var(--shadow);
+    }
+
+    .btn-lg {
+      padding: 1.1rem 2.8rem;
+      font-size: 1rem;
+    }
+
+    /* ─── NAVBAR ─── */
+    nav {
+      position: sticky;
+      top: 0;
+      left: 0;
+      right: 0;
+      z-index: 1000;
+      background: rgba(11, 28, 46, 0.96);
+      backdrop-filter: blur(12px);
+      border-bottom: 1px solid rgba(200, 151, 42, 0.15);
+      padding: 0;
+    }
+
+    .nav-inner {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      height: 72px;
+      max-width: 1160px;
+      margin: 0 auto;
+      padding: 0 2rem;
+    }
+
+    .logo {
+      display: flex;
+      align-items: center;
+      gap: 0.75rem;
+      text-decoration: none;
+    }
+
+    .logo-mark {
+      width: 40px;
+      height: 40px;
+      background: var(--gold);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-family: 'Cormorant Garamond', serif;
+      font-size: 1.4rem;
+      font-weight: 700;
+      color: var(--navy);
+      border-radius: var(--radius);
+    }
+
+    .logo-text {
+      color: var(--white);
+      font-family: 'Cormorant Garamond', serif;
+      font-size: 1.25rem;
+      font-weight: 600;
+      line-height: 1.1;
+      white-space: nowrap;
+    }
+
+    @media (max-width: 400px) {
+      .logo-text {
+        font-size: 1.1rem;
+      }
+
+      .logo-sub {
+        font-size: 0.55rem;
+      }
+    }
+
+    .logo-sub {
+      color: var(--gold);
+      font-family: 'DM Mono', monospace;
+      font-size: 0.6rem;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      display: block;
+    }
+
+    nav ul {
+      display: flex;
+      align-items: center;
+      gap: 0.25rem;
+      list-style: none;
+    }
+
+    nav ul li a {
+      color: rgba(255, 255, 255, 0.75);
+      text-decoration: none;
+      font-size: 0.88rem;
+      font-weight: 500;
+      padding: 0.5rem 0.85rem;
+      border-radius: var(--radius);
+      transition: all 0.2s;
+    }
+
+    nav ul li a:hover {
+      color: var(--gold);
+      background: rgba(200, 151, 42, 0.08);
+    }
+
+    nav ul li a.active {
+      color: var(--gold);
+    }
+
+    .nav-cta {
+      margin-left: 0.75rem;
+    }
+
+    .hamburger {
+      display: none;
+      background: none;
+      border: none;
+      cursor: pointer;
+      padding: 0.5rem;
+    }
+
+    .hamburger span {
+      display: block;
+      width: 22px;
+      height: 2px;
+      background: var(--white);
+      margin: 5px 0;
+      transition: 0.3s;
+    }
+
+    @media (max-width: 992px) {
+      .nav-menu {
+        display: none;
+        position: fixed;
+        top: 72px;
+        left: 0;
+        right: 0;
+        bottom: 0;
+        background: var(--navy);
+        flex-direction: column;
+        padding: 2rem;
+        gap: 1.5rem;
+        z-index: 999;
+        overflow-y: auto;
+      }
+
+      .nav-menu li {
+        width: 100%;
+      }
+
+      .nav-menu li a {
+        font-size: 1.25rem;
+        display: block;
+        padding: 1rem;
+        border-bottom: 1px solid rgba(255, 255, 255, 0.05);
+      }
+
+      .hamburger {
+        display: block;
+      }
+    }
+
+    /* ─── HERO ─── */
+    #home {
+      min-height: 100vh;
+      background: var(--navy);
+      display: flex;
+      align-items: center;
+      position: relative;
+      overflow: hidden;
+    }
+
+    .hero-grid {
+      position: absolute;
+      inset: 0;
+      background-image:
+        linear-gradient(rgba(200, 151, 42, 0.06) 1px, transparent 1px),
+        linear-gradient(90deg, rgba(200, 151, 42, 0.06) 1px, transparent 1px);
+      background-size: 60px 60px;
+      pointer-events: none;
+    }
+
+    .hero-glow {
+      position: absolute;
+      top: -20%;
+      right: -10%;
+      width: 700px;
+      height: 700px;
+      background: radial-gradient(ellipse, rgba(200, 151, 42, 0.12) 0%, transparent 65%);
+      pointer-events: none;
+    }
+
+    .hero-content {
+      position: relative;
+      z-index: 2;
+      padding: 5rem 0;
+    }
+
+    @media (max-width: 768px) {
+      .hero-content {
+        text-align: center;
+        padding: 3rem 0;
+      }
+
+      .hero-actions {
+        justify-content: center;
+      }
+
+      .hero-content p {
+        margin-left: auto;
+        margin-right: auto;
+      }
+    }
+
+    .hero-badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.6rem;
+      background: rgba(200, 151, 42, 0.12);
+      border: 1px solid rgba(200, 151, 42, 0.3);
+      padding: 0.45rem 1rem;
+      border-radius: 100px;
+      margin-bottom: 2rem;
+      animation: fadeUp 0.6s ease both;
+    }
+
+    .hero-badge span {
+      color: var(--gold);
+      font-family: 'DM Mono', monospace;
+      font-size: 0.7rem;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+    }
+
+    .hero-badge::before {
+      content: '●';
+      color: var(--gold);
+      font-size: 0.5rem;
+      animation: pulse 2s infinite;
+    }
+
+    @keyframes pulse {
+
+      0%,
+      100% {
+        opacity: 1;
+      }
+
+      50% {
+        opacity: 0.3;
+      }
+    }
+
+    @keyframes fadeUp {
+      from {
+        opacity: 0;
+        transform: translateY(20px);
+      }
+
+      to {
+        opacity: 1;
+        transform: translateY(0);
+      }
+    }
+
+    .hero-content h1 {
+      color: var(--white);
+      max-width: 780px;
+      margin-bottom: 1.5rem;
+      animation: fadeUp 0.6s 0.1s ease both;
+    }
+
+    .hero-content h1 em {
+      color: var(--gold);
+      font-style: italic;
+    }
+
+    .hero-content p {
+      color: rgba(255, 255, 255, 0.65);
+      font-size: 1.15rem;
+      max-width: 560px;
+      margin-bottom: 2.5rem;
+      animation: fadeUp 0.6s 0.2s ease both;
+    }
+
+    .hero-actions {
+      display: flex;
+      gap: 1rem;
+      flex-wrap: wrap;
+      animation: fadeUp 0.6s 0.3s ease both;
+    }
+
+    .hero-stats {
+      display: flex;
+      gap: 3rem;
+      margin-top: 4rem;
+      padding-top: 3rem;
+      border-top: 1px solid rgba(255, 255, 255, 0.08);
+      animation: fadeUp 0.6s 0.4s ease both;
+      flex-wrap: wrap;
+      gap: 2rem;
+    }
+
+    .hero-stat-num {
+      font-family: 'Cormorant Garamond', serif;
+      font-size: clamp(2rem, 5vw, 2.5rem);
+      font-weight: 700;
+      color: var(--gold);
+      line-height: 1;
+    }
+
+    .hero-stat-label {
+      color: rgba(255, 255, 255, 0.5);
+      font-size: 0.75rem;
+      margin-top: 0.25rem;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+    }
+
+    @media (max-width: 480px) {
+      .hero-stats {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        gap: 1.5rem;
+        text-align: center;
+      }
+    }
+
+    /* ─── TRUST BAR ─── */
+    .trust-bar {
+      background: var(--white);
+      padding: 1.5rem 0;
+      border-bottom: 1px solid var(--border);
+    }
+
+    .trust-bar-inner {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 1.5rem;
+    }
+
+    .trust-item {
+      display: flex;
+      align-items: center;
+      gap: 0.6rem;
+      font-size: 0.88rem;
+      font-weight: 500;
+      color: var(--text);
+    }
+
+    .trust-icon {
+      font-size: 1.1rem;
+    }
+
+    /* ─── SECTION HEADERS ─── */
+    .section-header {
+      margin-bottom: 3.5rem;
+    }
+
+    .section-header.center {
+      text-align: center;
+    }
+
+    .section-header p {
+      max-width: 560px;
+      margin-top: 1rem;
+    }
+
+    .section-header.center p {
+      margin: 1rem auto 0;
+    }
+
+    /* ─── ABOUT SECTION ─── */
+    #about {
+      background: var(--cream);
+    }
+
+    .about-img-block {
+      position: relative;
+    }
+
+    .about-img-main {
+      background: linear-gradient(135deg, var(--navy-mid) 0%, var(--navy-light) 100%);
+      border-radius: var(--radius-lg);
+      aspect-ratio: 4/5;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      overflow: hidden;
+      position: relative;
+    }
+
+    .about-img-overlay {
+      position: absolute;
+      inset: 0;
+      background-image:
+        linear-gradient(rgba(200, 151, 42, 0.05) 1px, transparent 1px),
+        linear-gradient(90deg, rgba(200, 151, 42, 0.05) 1px, transparent 1px);
+      background-size: 30px 30px;
+    }
+
+    .about-credential-card {
+      position: absolute;
+      bottom: -1.5rem;
+      right: -1.5rem;
+      background: var(--white);
+      border: 1px solid var(--border);
+      box-shadow: var(--shadow-lg);
+      padding: 1.25rem 1.5rem;
+      border-radius: var(--radius-lg);
+      min-width: 200px;
+    }
+
+    .cred-title {
+      font-size: 0.72rem;
+      font-family: 'DM Mono', monospace;
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+      color: var(--gold);
+      margin-bottom: 0.5rem;
+    }
+
+    .cred-item {
+      font-size: 0.85rem;
+      font-weight: 600;
+      color: var(--navy);
+      margin-bottom: 0.25rem;
+    }
+
+    .cred-sub {
+      font-size: 0.78rem;
+      color: var(--text-muted);
+    }
+
+    .about-content .highlight-list {
+      list-style: none;
+      margin-top: 1.5rem;
+    }
+
+    .about-content .highlight-list li {
+      display: flex;
+      align-items: flex-start;
+      gap: 0.75rem;
+      padding: 0.75rem 0;
+      border-bottom: 1px solid var(--border);
+      font-size: 0.95rem;
+      color: var(--text);
+    }
+
+    .about-content .highlight-list li:last-child {
+      border-bottom: none;
+    }
+
+    .check {
+      color: var(--gold);
+      font-size: 1rem;
+      flex-shrink: 0;
+      margin-top: 0.15rem;
+    }
+
+    .about-inner-letter {
+      background: var(--navy);
+      color: var(--white);
+      font-family: 'Cormorant Garamond', serif;
+      font-size: 6rem;
+      font-weight: 700;
+      opacity: 0.15;
+      position: relative;
+      z-index: 1;
+      user-select: none;
+    }
+
+    /* ─── PROGRAMS ─── */
+    #programs {
+      background: var(--white);
+    }
+
+    .program-card {
+      background: var(--cream);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-lg);
+      padding: 2rem;
+      transition: all 0.3s ease;
+      position: relative;
+      overflow: hidden;
+    }
+
+    .program-card::before {
+      content: '';
+      position: absolute;
+      top: 0;
+      left: 0;
+      right: 0;
+      height: 3px;
+      background: linear-gradient(90deg, var(--gold), var(--gold-light));
+      transform: scaleX(0);
+      transition: transform 0.3s ease;
+      transform-origin: left;
+    }
+
+    .program-card:hover::before {
+      transform: scaleX(1);
+    }
+
+    .program-card:hover {
+      transform: translateY(-4px);
+      box-shadow: var(--shadow-lg);
+      border-color: rgba(200, 151, 42, 0.2);
+    }
+
+    .program-icon {
+      width: 52px;
+      height: 52px;
+      background: rgba(200, 151, 42, 0.1);
+      border-radius: var(--radius);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 1.5rem;
+      margin-bottom: 1.25rem;
+    }
+
+    .program-tag {
+      display: inline-block;
+      background: rgba(200, 151, 42, 0.12);
+      color: var(--gold);
+      font-family: 'DM Mono', monospace;
+      font-size: 0.65rem;
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+      padding: 0.25rem 0.6rem;
+      border-radius: 100px;
+      margin-bottom: 0.75rem;
+    }
+
+    .program-card h3 {
+      font-size: 1.45rem;
+      margin-bottom: 0.75rem;
+    }
+
+    .program-card p {
+      font-size: 0.92rem;
+    }
+
+    .program-features {
+      list-style: none;
+      margin-top: 1.25rem;
+    }
+
+    .program-features li {
+      font-size: 0.88rem;
+      color: var(--text);
+      padding: 0.3rem 0;
+      display: flex;
+      align-items: center;
+      gap: 0.5rem;
+    }
+
+    .program-features li::before {
+      content: '→';
+      color: var(--gold);
+      font-weight: 600;
+    }
+
+    /* ─── METHODOLOGY ─── */
+    #methodology {
+      background: var(--navy);
+      color: var(--white);
+      overflow: hidden;
+      position: relative;
+    }
+
+    #methodology::before {
+      content: '';
+      position: absolute;
+      inset: 0;
+      background-image: linear-gradient(rgba(200, 151, 42, 0.04) 1px, transparent 1px), linear-gradient(90deg, rgba(200, 151, 42, 0.04) 1px, transparent 1px);
+      background-size: 60px 60px;
+    }
+
+    #methodology .eyebrow {
+      color: var(--gold);
+    }
+
+    #methodology h2 {
+      color: var(--white);
+    }
+
+    #methodology p {
+      color: rgba(255, 255, 255, 0.6);
+    }
+
+    .method-step {
+      position: relative;
+      padding-left: 3.5rem;
+      padding-bottom: 3rem;
+      border-left: 1px solid rgba(200, 151, 42, 0.2);
+    }
+
+    .method-step:last-child {
+      border-left: none;
+      padding-bottom: 0;
+    }
+
+    .step-num {
+      position: absolute;
+      left: -1.25rem;
+      top: 0;
+      width: 2.5rem;
+      height: 2.5rem;
+      background: var(--gold);
+      color: var(--navy);
+      font-family: 'DM Mono', monospace;
+      font-size: 0.75rem;
+      font-weight: 600;
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .method-step h4 {
+      color: var(--white);
+      font-size: 1.1rem;
+      margin-bottom: 0.5rem;
+    }
+
+    .method-step p {
+      font-size: 0.9rem;
+    }
+
+    .analytics-card {
+      background: rgba(255, 255, 255, 0.05);
+      border: 1px solid rgba(200, 151, 42, 0.2);
+      border-radius: var(--radius-lg);
+      padding: 2rem;
+    }
+
+    .analytics-title {
+      color: var(--gold);
+      font-family: 'DM Mono', monospace;
+      font-size: 0.7rem;
+      letter-spacing: 0.15em;
+      text-transform: uppercase;
+      margin-bottom: 1.5rem;
+    }
+
+    .metric-row {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 0.85rem 0;
+      border-bottom: 1px solid rgba(255, 255, 255, 0.06);
+    }
+
+    .metric-row:last-of-type {
+      border-bottom: none;
+    }
+
+    .metric-label {
+      color: rgba(255, 255, 255, 0.55);
+      font-size: 0.85rem;
+    }
+
+    .metric-value {
+      color: var(--white);
+      font-weight: 600;
+      font-size: 0.95rem;
+    }
+
+    .metric-bar-wrap {
+      width: 100%;
+      background: rgba(255, 255, 255, 0.06);
+      border-radius: 100px;
+      height: 4px;
+      margin-top: 0.5rem;
+    }
+
+    .metric-bar {
+      height: 4px;
+      background: linear-gradient(90deg, var(--gold), var(--gold-light));
+      border-radius: 100px;
+    }
+
+    .report-badge {
+      display: inline-flex;
+      gap: 0.5rem;
+      align-items: center;
+      background: rgba(200, 151, 42, 0.12);
+      border: 1px solid rgba(200, 151, 42, 0.25);
+      padding: 0.5rem 1rem;
+      border-radius: 100px;
+      margin-top: 1.25rem;
+      font-size: 0.8rem;
+      color: var(--gold-light);
+      font-family: 'DM Mono', monospace;
+    }
+
+    /* ─── DIFFERENTIATORS ─── */
+    #differentiators {
+      background: var(--cream);
+    }
+
+    .diff-grid {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 1.5rem;
+    }
+
+    @media (max-width: 900px) {
+      .diff-grid {
+        grid-template-columns: 1fr 1fr;
+      }
+    }
+
+    @media (max-width: 600px) {
+      .diff-grid {
+        grid-template-columns: 1fr;
+      }
+    }
+
+    .diff-card {
+      background: var(--white);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-lg);
+      padding: 1.75rem;
+      transition: all 0.25s ease;
+    }
+
+    .diff-card:hover {
+      box-shadow: var(--shadow);
+      transform: translateY(-2px);
+    }
+
+    .diff-icon {
+      font-size: 1.75rem;
+      margin-bottom: 1rem;
+    }
+
+    .diff-card h4 {
+      font-family: 'DM Sans', sans-serif;
+      font-size: 0.95rem;
+      font-weight: 600;
+      color: var(--navy);
+      margin-bottom: 0.5rem;
+    }
+
+    .diff-card p {
+      font-size: 0.83rem;
+      line-height: 1.6;
+    }
+
+    /* ─── ASSESSMENT ─── */
+    #assessment {
+      background: var(--white);
+    }
+
+    .assessment-form-wrap {
+      background: var(--navy);
+      border-radius: var(--radius-lg);
+      padding: 3rem;
+      position: relative;
+      overflow: hidden;
+    }
+
+    .assessment-form-wrap::before {
+      content: 'FREE';
+      position: absolute;
+      top: -1rem;
+      right: 2rem;
+      background: var(--gold);
+      color: var(--navy);
+      font-family: 'DM Mono', monospace;
+      font-size: 0.65rem;
+      font-weight: 600;
+      letter-spacing: 0.12em;
+      padding: 0.35rem 0.85rem;
+      border-radius: 0 0 var(--radius) var(--radius);
+    }
+
+    .assessment-form-wrap .eyebrow {
+      color: var(--gold);
+    }
+
+    .assessment-form-wrap h2 {
+      color: var(--white);
+      font-size: 2.2rem;
+      margin-bottom: 0.75rem;
+    }
+
+    .assessment-form-wrap>p {
+      color: rgba(255, 255, 255, 0.6);
+      margin-bottom: 2rem;
+    }
+
+    .form-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 1rem;
+    }
+
+    @media (max-width: 600px) {
+      .form-grid {
+        grid-template-columns: 1fr;
+      }
+    }
+
+    .form-group {
+      display: flex;
+      flex-direction: column;
+      gap: 0.4rem;
+    }
+
+    .form-group.full {
+      grid-column: 1 / -1;
+    }
+
+    .form-group label {
+      font-size: 0.78rem;
+      font-weight: 600;
+      letter-spacing: 0.05em;
+      text-transform: uppercase;
+      color: rgba(255, 255, 255, 0.55);
+    }
+
+    .form-group input,
+    .form-group select,
+    .form-group textarea {
+      background: rgba(255, 255, 255, 0.07);
+      border: 1px solid rgba(255, 255, 255, 0.12);
+      border-radius: var(--radius);
+      padding: 0.8rem 1rem;
+      color: var(--white);
+      font-family: 'DM Sans', sans-serif;
+      font-size: 0.9rem;
+      outline: none;
+      transition: border-color 0.2s;
+    }
+
+    .form-group input::placeholder,
+    .form-group textarea::placeholder {
+      color: rgba(255, 255, 255, 0.25);
+    }
+
+    .form-group select option {
+      background: var(--navy);
+    }
+
+    .form-group input:focus,
+    .form-group select:focus,
+    .form-group textarea:focus {
+      border-color: var(--gold);
+    }
+
+    .form-note {
+      font-size: 0.78rem;
+      color: rgba(255, 255, 255, 0.35);
+      margin-top: 1rem;
+      text-align: center;
+    }
+
+    .assessment-benefits {
+      padding-left: 1.5rem;
+    }
+
+    @media (max-width: 900px) {
+      .assessment-benefits {
+        padding-left: 0;
+        margin-top: 3rem;
+      }
+    }
+
+    .assessment-benefits h3 {
+      font-size: 1.8rem;
+      margin-bottom: 1rem;
+    }
+
+    .assessment-benefits p {
+      margin-bottom: 2rem;
+    }
+
+    .benefit-item {
+      display: flex;
+      gap: 1rem;
+      padding: 1.25rem 0;
+      border-bottom: 1px solid var(--border);
+    }
+
+    .benefit-item:last-of-type {
+      border-bottom: none;
+    }
+
+    .benefit-num {
+      font-family: 'DM Mono', monospace;
+      font-size: 0.75rem;
+      color: var(--gold);
+      font-weight: 600;
+      min-width: 2.5rem;
+      padding-top: 0.15rem;
+    }
+
+    .benefit-text h4 {
+      font-family: 'DM Sans', sans-serif;
+      font-size: 0.95rem;
+      font-weight: 600;
+      margin-bottom: 0.25rem;
+    }
+
+    .benefit-text p {
+      font-size: 0.85rem;
+    }
+
+    .urgency-banner {
+      background: linear-gradient(135deg, var(--gold) 0%, var(--gold-light) 100%);
+      border-radius: var(--radius);
+      padding: 1rem 1.5rem;
+      display: flex;
+      align-items: center;
+      gap: 1rem;
+      margin-top: 2rem;
+    }
+
+    .urgency-banner span {
+      color: var(--navy);
+      font-weight: 600;
+      font-size: 0.9rem;
+    }
+
+    /* ─── TESTIMONIALS ─── */
+    #testimonials {
+      background: var(--cream);
+    }
+
+    .testimonial-card {
+      background: var(--white);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-lg);
+      padding: 2rem;
+      position: relative;
+    }
+
+    .testimonial-card::before {
+      content: '"';
+      position: absolute;
+      top: 1rem;
+      right: 1.5rem;
+      font-family: 'Cormorant Garamond', serif;
+      font-size: 4rem;
+      color: var(--gold);
+      opacity: 0.3;
+      line-height: 1;
+    }
+
+    .stars {
+      color: var(--gold);
+      margin-bottom: 1rem;
+      font-size: 0.9rem;
+    }
+
+    .testimonial-card blockquote {
+      font-size: 0.95rem;
+      color: var(--text);
+      line-height: 1.8;
+      font-style: italic;
+      margin-bottom: 1.5rem;
+    }
+
+    .testimonial-author {
+      display: flex;
+      align-items: center;
+      gap: 0.75rem;
+    }
+
+    .author-avatar {
+      width: 42px;
+      height: 42px;
+      border-radius: 50%;
+      background: linear-gradient(135deg, var(--navy) 0%, var(--navy-light) 100%);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-family: 'Cormorant Garamond', serif;
+      font-size: 1.1rem;
+      font-weight: 700;
+      color: var(--gold);
+    }
+
+    .author-name {
+      font-weight: 600;
+      font-size: 0.9rem;
+      color: var(--navy);
+    }
+
+    .author-role {
+      font-size: 0.78rem;
+      color: var(--text-muted);
+    }
+
+    /* ─── RESULTS ─── */
+    #results {
+      background: var(--white);
+    }
+
+    .result-stat {
+      text-align: center;
+      padding: 2rem;
+      border: 1px solid var(--border);
+      border-radius: var(--radius-lg);
+      background: var(--cream);
+    }
+
+    .result-stat .big-num {
+      font-family: 'Cormorant Garamond', serif;
+      font-size: 3.5rem;
+      font-weight: 700;
+      color: var(--navy);
+      line-height: 1;
+      margin-bottom: 0.25rem;
+    }
+
+    .result-stat .big-num span {
+      color: var(--gold);
+    }
+
+    .result-stat p {
+      font-size: 0.85rem;
+    }
+
+    /* ─── FAQ ─── */
+    #faq {
+      background: var(--cream);
+    }
+
+    .faq-item {
+      border-bottom: 1px solid var(--border);
+    }
+
+    .faq-question {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 1.5rem 0;
+      cursor: pointer;
+      font-weight: 600;
+      font-size: 1rem;
+      color: var(--navy);
+      transition: color 0.2s;
+      background: none;
+      border: none;
+      width: 100%;
+      text-align: left;
+      font-family: 'DM Sans', sans-serif;
+    }
+
+    .faq-question:hover {
+      color: var(--gold);
+    }
+
+    .faq-icon {
+      font-size: 1.25rem;
+      color: var(--gold);
+      flex-shrink: 0;
+      transition: transform 0.3s;
+    }
+
+    .faq-answer {
+      display: none;
+      padding-bottom: 1.5rem;
+      font-size: 0.93rem;
+      color: var(--text-muted);
+      line-height: 1.8;
+    }
+
+    .faq-answer.open {
+      display: block;
+    }
+
+    .faq-question.active .faq-icon {
+      transform: rotate(45deg);
+    }
+
+    /* ─── CONTACT ─── */
+    #contact {
+      background: var(--navy);
+      color: var(--white);
+      position: relative;
+      overflow: hidden;
+    }
+
+    #contact::before {
+      content: '';
+      position: absolute;
+      inset: 0;
+      background-image: linear-gradient(rgba(200, 151, 42, 0.04) 1px, transparent 1px), linear-gradient(90deg, rgba(200, 151, 42, 0.04) 1px, transparent 1px);
+      background-size: 60px 60px;
+    }
+
+    #contact .eyebrow {
+      color: var(--gold);
+    }
+
+    #contact h2 {
+      color: var(--white);
+    }
+
+    .contact-info-card {
+      background: rgba(255, 255, 255, 0.04);
+      border: 1px solid rgba(200, 151, 42, 0.15);
+      border-radius: var(--radius-lg);
+      padding: 2rem;
+    }
+
+    .contact-row {
+      display: flex;
+      gap: 1rem;
+      align-items: flex-start;
+      padding: 1rem 0;
+      border-bottom: 1px solid rgba(255, 255, 255, 0.06);
+    }
+
+    .contact-row:last-of-type {
+      border-bottom: none;
+    }
+
+    .contact-icon {
+      font-size: 1.25rem;
+      min-width: 1.5rem;
+    }
+
+    .contact-detail-label {
+      font-family: 'DM Mono', monospace;
+      font-size: 0.65rem;
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+      color: var(--gold);
+      margin-bottom: 0.25rem;
+    }
+
+    .contact-detail-val {
+      color: var(--white);
+      font-size: 0.92rem;
+    }
+
+    .contact-form input,
+    .contact-form textarea {
+      background: rgba(255, 255, 255, 0.07);
+      border: 1px solid rgba(255, 255, 255, 0.12);
+      border-radius: var(--radius);
+      padding: 0.8rem 1rem;
+      color: var(--white);
+      font-family: 'DM Sans', sans-serif;
+      font-size: 0.9rem;
+      outline: none;
+      width: 100%;
+      display: block;
+      margin-bottom: 1rem;
+      transition: border-color 0.2s;
+    }
+
+    .contact-form input::placeholder,
+    .contact-form textarea::placeholder {
+      color: rgba(255, 255, 255, 0.25);
+    }
+
+    .contact-form input:focus,
+    .contact-form textarea:focus {
+      border-color: var(--gold);
+    }
+
+    .contact-form label {
+      font-size: 0.78rem;
+      font-weight: 600;
+      letter-spacing: 0.05em;
+      text-transform: uppercase;
+      color: rgba(255, 255, 255, 0.55);
+      display: block;
+      margin-bottom: 0.4rem;
+    }
+
+    /* ─── FOOTER ─── */
+    footer {
+      background: #070F18;
+      color: rgba(255, 255, 255, 0.45);
+      padding: 4rem 0 2rem;
+      border-top: 1px solid rgba(200, 151, 42, 0.1);
+    }
+
+    .footer-grid {
+      display: grid;
+      grid-template-columns: 2fr 1fr 1fr 1fr;
+      gap: 3rem;
+      margin-bottom: 3rem;
+    }
+
+    @media (max-width: 768px) {
+      .footer-grid {
+        grid-template-columns: 1fr 1fr;
+        gap: 2rem;
+      }
+    }
+
+    @media (max-width: 480px) {
+      .footer-grid {
+        grid-template-columns: 1fr;
+      }
+    }
+
+    .footer-brand p {
+      font-size: 0.85rem;
+      line-height: 1.8;
+      margin-top: 1rem;
+      max-width: 280px;
+    }
+
+    .footer-col h5 {
+      color: var(--white);
+      font-family: 'DM Sans', sans-serif;
+      font-size: 0.82rem;
+      font-weight: 600;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      margin-bottom: 1.25rem;
+    }
+
+    .footer-col ul {
+      list-style: none;
+    }
+
+    .footer-col ul li {
+      margin-bottom: 0.65rem;
+    }
+
+    .footer-col ul li a {
+      color: rgba(255, 255, 255, 0.45);
+      text-decoration: none;
+      font-size: 0.88rem;
+      transition: color 0.2s;
+    }
+
+    .footer-col ul li a:hover {
+      color: var(--gold);
+    }
+
+    .footer-bottom {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding-top: 2rem;
+      border-top: 1px solid rgba(255, 255, 255, 0.06);
+      font-size: 0.8rem;
+      flex-wrap: wrap;
+      gap: 1rem;
+    }
+
+    .footer-bottom a {
+      color: var(--gold);
+      text-decoration: none;
+    }
+
+    .accreditation-line {
+      display: flex;
+      align-items: center;
+      gap: 1rem;
+      flex-wrap: wrap;
+    }
+
+    .acc-badge {
+      background: rgba(200, 151, 42, 0.1);
+      border: 1px solid rgba(200, 151, 42, 0.2);
+      padding: 0.25rem 0.75rem;
+      border-radius: 100px;
+      font-family: 'DM Mono', monospace;
+      font-size: 0.65rem;
+      letter-spacing: 0.1em;
+      color: var(--gold-light);
+    }
+
+    /* ─── PAGE SECTIONS (tab routing) ─── */
+    .page-section {
+      display: none;
+    }
+
+    .page-section.active {
+      display: block;
+    }
+
+    /* ─── RESULTS PAGE ─── */
+    .results-hero {
+      background: var(--navy);
+      padding: 8rem 0 5rem;
+      position: relative;
+      overflow: hidden;
+    }
+
+    .results-hero::before {
+      content: '';
+      position: absolute;
+      inset: 0;
+      background-image: linear-gradient(rgba(200, 151, 42, 0.04) 1px, transparent 1px), linear-gradient(90deg, rgba(200, 151, 42, 0.04) 1px, transparent 1px);
+      background-size: 60px 60px;
+    }
+
+    .results-hero h1 {
+      color: var(--white);
+    }
+
+    .results-hero p {
+      color: rgba(255, 255, 255, 0.6);
+      max-width: 540px;
+      margin-top: 1rem;
+    }
+
+    /* ─── MOBILE ADJUSTMENTS ─── */
+    @media (max-width: 768px) {
+      .assessment-form-wrap {
+        padding: 2.5rem 1.5rem;
+      }
+
+      .footer-bottom {
+        flex-direction: column;
+        text-align: center;
+        gap: 1.5rem;
+      }
+
+      .hero-stats {
+        padding-top: 2rem;
+        margin-top: 2rem;
+      }
+    }
+
+    /* ─── SCROLL REVEAL ─── */
+    .reveal {
+      opacity: 0;
+      transform: translateY(24px);
+      transition: opacity 0.6s ease, transform 0.6s ease;
+    }
+
+    .reveal.visible {
+      opacity: 1;
+      transform: none;
+    }
+
+    .reveal-delay-1 {
+      transition-delay: 0.1s;
+    }
+
+    .reveal-delay-2 {
+      transition-delay: 0.2s;
+    }
+
+    .reveal-delay-3 {
+      transition-delay: 0.3s;
+    }
+
+    /* ─── ANNOUNCEMENT BANNER ─── */
+    .announcement {
+      background: linear-gradient(90deg, var(--gold), var(--gold-light));
+      color: var(--navy);
+      text-align: center;
+      padding: 0.75rem 1rem;
+      font-size: 0.85rem;
+      font-weight: 700;
+      letter-spacing: 0.02em;
+      position: relative;
+      z-index: 1001;
+      display: block;
+    }
+
+    .announcement a {
+      color: var(--navy);
+      font-weight: 700;
+      text-decoration: underline;
+    }
+
+    /* ─── DIVIDER ─── */
+    .gold-divider {
+      width: 48px;
+      height: 3px;
+      background: linear-gradient(90deg, var(--gold), var(--gold-light));
+      border-radius: 100px;
+      display: block;
+      margin: 1.25rem 0;
+    }
+
+    .center .gold-divider {
+      margin: 1.25rem auto;
+    }
+
+    /* ─── WHATSAPP CHAT BUBBLE ─── */
+    .wa-float {
+      position: fixed;
+      width: 60px;
+      height: 60px;
+      bottom: 30px;
+      right: 30px;
+      background-color: #25d366;
+      color: #fff;
+      border-radius: 50px;
+      text-align: center;
+      font-size: 30px;
+      box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2);
+      z-index: 1002;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      text-decoration: none;
+      transition: all 0.3s ease;
+      animation: bounceIn 1s both 1s;
+    }
+
+    .wa-float:hover {
+      transform: scale(1.1);
+      background-color: #128c7e;
+      box-shadow: 0 8px 25px rgba(37, 211, 102, 0.4);
+    }
+
+    .wa-tooltip {
+      position: absolute;
+      right: 75px;
+      background: #fff;
+      color: var(--navy);
+      padding: 0.6rem 1rem;
+      border-radius: var(--radius);
+      font-size: 0.82rem;
+      font-weight: 600;
+      white-space: nowrap;
+      box-shadow: var(--shadow);
+      opacity: 0;
+      visibility: hidden;
+      transition: all 0.3s ease;
+      pointer-events: none;
+    }
+
+    .wa-float:hover .wa-tooltip {
+      opacity: 1;
+      visibility: visible;
+      right: 85px;
+    }
+
+    @keyframes bounceIn {
+      0% {
+        opacity: 0;
+        transform: scale(0.3) translateY(100px);
+      }
+
+      50% {
+        opacity: 1;
+        transform: scale(1.05) translateY(-10px);
+      }
+
+      70% {
+        transform: scale(0.9) translateY(5px);
+      }
+
+      100% {
+        transform: scale(1) translateY(0);
+      }
+    }
+
+    @media (max-width: 768px) {
+      .wa-float {
+        width: 50px;
+        height: 50px;
+        bottom: 20px;
+        right: 20px;
+        font-size: 24px;
+      }
+    }
+
+    /* ─── LOGIN & DASHBOARD ─── */
+    .login-container {
+      min-height: 80vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 2rem;
+      background: var(--navy);
+      position: relative;
+    }
+
+    .login-card {
+      background: var(--white);
+      padding: 3rem;
+      border-radius: var(--radius-lg);
+      width: 100%;
+      max-width: 450px;
+      box-shadow: var(--shadow-lg);
+      z-index: 2;
+    }
+
+    .login-card input {
+      color: var(--navy) !important;
+    }
+
+    .login-card input::placeholder {
+      color: var(--text-muted) !important;
+    }
+
+    .dashboard-container {
+      background: #F8FAFC;
+      padding: 3rem 0;
+      min-height: 100vh;
+    }
+
+    .dashboard-grid {
+      display: grid;
+      grid-template-columns: 280px 1fr;
+      gap: 2.5rem;
+      align-items: start;
+    }
+
+    .dashboard-sidebar {
+      background: var(--navy);
+      padding: 2.5rem 1.5rem;
+      border-radius: 24px;
+      position: sticky;
+      top: 100px;
+      box-shadow: 0 20px 40px rgba(0, 0, 0, 0.1);
+      transition: all 0.3s ease;
+      color: var(--white);
+      border: none;
+    }
+
+    .dash-user-info {
+      text-align: center;
+      margin-bottom: 2.5rem;
+      padding-bottom: 2rem;
+      border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+    }
+
+    .dash-avatar {
+      width: 80px;
+      height: 80px;
+      background: linear-gradient(135deg, var(--gold), #D4AF37);
+      color: var(--navy);
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 1.8rem;
+      font-weight: 800;
+      margin: 0 auto 1.25rem;
+      box-shadow: 0 10px 20px rgba(212, 175, 55, 0.3);
+      border: 4px solid rgba(255, 255, 255, 0.1);
+    }
+
+    .dash-nav-link {
+      display: flex;
+      align-items: center;
+      gap: 1.25rem;
+      padding: 1rem 1.5rem;
+      border-radius: 16px;
+      color: rgba(255, 255, 255, 0.6);
+      text-decoration: none;
+      font-weight: 600;
+      font-size: 0.95rem;
+      transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+      background: transparent;
+      border: none;
+      width: 100%;
+      cursor: pointer;
+      margin-bottom: 0.5rem;
+      text-align: left;
+    }
+
+    .dash-nav-link:hover {
+      color: var(--white);
+      background: rgba(255, 255, 255, 0.05);
+      transform: translateX(5px);
+    }
+
+    .dash-nav-link.active {
+      background: var(--gold) !important;
+      color: var(--navy) !important;
+      box-shadow: 0 10px 20px rgba(212, 175, 55, 0.2);
+    }
+
+    .dashboard-content {
+      display: flex;
+      flex-direction: column;
+      gap: 2.5rem;
+    }
+
+    .dash-welcome-banner {
+      background: linear-gradient(135deg, var(--navy), #1A3A5A);
+      border-radius: 24px;
+      padding: 3rem;
+      color: var(--white);
+      position: relative;
+      overflow: hidden;
+      box-shadow: 0 15px 35px rgba(11, 28, 46, 0.15);
+    }
+
+    .dash-welcome-banner h2 {
+      color: white;
+      margin: 0.5rem 0;
+      font-size: 2.2rem;
+    }
+
+    .stat-card-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 1.5rem;
+    }
+
+    .stat-card {
+      background: var(--white);
+      padding: 1.75rem;
+      border-radius: 24px;
+      box-shadow: 0 10px 25px rgba(0, 0, 0, 0.03);
+      border: 1px solid rgba(0, 0, 0, 0.02);
+      transition: all 0.3s ease;
+      display: flex;
+      flex-direction: column;
+      gap: 0.75rem;
+    }
+
+    .stat-card-icon {
+      font-size: 1.5rem;
+      width: 48px;
+      height: 48px;
+      background: #F1F5F9;
+      border-radius: 12px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      margin-bottom: 0.5rem;
+    }
+
+    .stat-card:hover {
+      transform: translateY(-8px);
+      box-shadow: 0 20px 40px rgba(0, 0, 0, 0.08);
+    }
+
+    .dashboard-table-card {
+      background: var(--white);
+      padding: 2.5rem;
+      border-radius: 24px;
+      box-shadow: 0 10px 25px rgba(0, 0, 0, 0.03);
+    }
+
+    .dash-section {
+      display: none;
+      flex-direction: column;
+      gap: 2.5rem;
+      animation: dashFadeIn 0.4s ease-out;
+    }
+
+    .dash-section.active {
+      display: flex;
+    }
+
+    @keyframes dashFadeIn {
+      from {
+        opacity: 0;
+        transform: translateY(15px);
+      }
+
+      to {
+        opacity: 1;
+        transform: translateY(0);
+      }
+    }
+
+    @media (max-width: 992px) {
+      .dashboard-grid {
+        grid-template-columns: 1fr;
+        gap: 1.5rem;
+      }
+
+      .dashboard-sidebar {
+        position: sticky;
+        top: 80px;
+        z-index: 100;
+        padding: 0.75rem;
+        margin-bottom: 1rem;
+        border-radius: 16px;
+        background: var(--navy);
+      }
+
+      .dash-user-info {
+        display: none;
+      }
+
+      .dash-nav-list {
+        display: flex;
+        overflow-x: auto;
+        gap: 0.5rem;
+        padding-bottom: 5px;
+        scrollbar-width: none;
+      }
+
+      .dash-nav-list::-webkit-scrollbar {
+        display: none;
+      }
+
+      .dash-nav-link {
+        white-space: nowrap;
+        flex: 0 0 auto;
+        padding: 0.6rem 1.25rem;
+        font-size: 0.85rem;
+        margin-bottom: 0;
+      }
+
+      .stat-card-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .dash-welcome-banner {
+        padding: 2rem;
+      }
+    }
+  </style>
+
+</head>
+
+<body>
+
+  <!-- ANNOUNCEMENT BANNER -->
+  <div class="announcement">
+    🎓 &nbsp;2026 Enrollment Now Open — Limited seats available for Grade 6–12. &nbsp;<a href="#assessment">Book Your
+      Free Assessment →</a>
+  </div>
+
+  <!-- NAVIGATION -->
+  <nav>
+    <div class="nav-inner">
+      <a href="#home" class="logo" onclick="showPage('home')">
+        <div class="logo-mark">A</div>
+        <div class="logo-text">
+          Apex Academy
+          <span class="logo-sub">Addis Ababa · Est. 2024</span>
+        </div>
+      </a>
+      <ul class="nav-menu">
+        <li><a href="#home" onclick="showPage('home')" class="active" id="nav-home">Home</a></li>
+        <li><a href="#about" onclick="showPage('about')" id="nav-about">About Us</a></li>
+        <li><a href="#programs" onclick="showPage('programs')" id="nav-programs">Programs</a></li>
+        <li><a href="#methodology" onclick="showPage('results')" id="nav-results">Results</a></li>
+        <li><a href="#contact" onclick="showPage('contact')" id="nav-contact">Contact</a></li>
+        <li class="nav-cta">
+          <a href="#assessment" onclick="showPage('assessment')" class="btn btn-primary" id="nav-assessment">Free
+            Assessment</a>
+        </li>
+      </ul>
+      <button class="hamburger" onclick="toggleMenu()" aria-label="Menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- ══════════════════════════════════════════
+     HOME PAGE
+══════════════════════════════════════════ -->
+  <div id="page-home" class="page-section active">
+
+    <!-- HERO -->
+    <section id="home">
+      <div class="hero-grid"></div>
+      <div class="hero-glow"></div>
+      <div class="container">
+        <div class="hero-content">
+          <div class="hero-badge">
+            <span>Betel, Addis Ababa · Hybrid Learning Academy</span>
+          </div>
+          <h1>Where Ethiopian Students Achieve <em>Academic Excellence</em></h1>
+          <p>A structured, data-driven English and Mathematics academy for Grade 6–12. Rigorous curriculum. Monthly
+            performance analytics. Real results for national exams and university success.</p>
+          <div class="hero-actions">
+            <a href="#" onclick="showPage('assessment')" class="btn btn-primary btn-lg">Book Free Assessment</a>
+            <a href="#" onclick="showPage('programs')" class="btn btn-outline btn-lg">Explore Programs</a>
+          </div>
+          <div class="hero-stats">
+            <div>
+              <div class="hero-stat-num">300+</div>
+              <div class="hero-stat-label">Student Capacity</div>
+            </div>
+            <div>
+              <div class="hero-stat-num">G6–12</div>
+              <div class="hero-stat-label">All Secondary Grades</div>
+            </div>
+            <div>
+              <div class="hero-stat-num">100%</div>
+              <div class="hero-stat-label">Monthly Reporting</div>
+            </div>
+            <div>
+              <div class="hero-stat-num">2</div>
+              <div class="hero-stat-label">Learning Modes</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- TRUST BAR -->
+    <div class="trust-bar">
+      <div class="container">
+        <div class="trust-bar-inner">
+          <div class="trust-item"><span class="trust-icon">🎓</span> BA in English Language</div>
+          <div class="trust-item"><span class="trust-icon">📰</span> Master's in Journalism</div>
+          <div class="trust-item"><span class="trust-icon">📊</span> Monthly Analytics Reports</div>
+          <div class="trust-item"><span class="trust-icon">🎥</span> Recorded Lessons for Revision</div>
+          <div class="trust-item"><span class="trust-icon">🏫</span> Physical + Online Classes</div>
+        </div>
+      </div>
+    </div>
+
+    <!-- ABOUT PREVIEW -->
+    <section id="about-preview">
+      <div class="container">
+        <div class="grid-2">
+          <div class="about-img-block">
+            <div class="about-img-main">
+              <div class="about-img-overlay"></div>
+              <div class="about-inner-letter">A</div>
+            </div>
+            <div class="about-credential-card">
+              <div class="cred-title">Qualifications</div>
+              <div class="cred-item">BA — English Language</div>
+              <div class="cred-sub">Specialized in Academic Writing</div>
+              <div class="cred-item" style="margin-top:0.75rem;">MA — Journalism</div>
+              <div class="cred-sub">Communication & Research Methods</div>
+            </div>
+          </div>
+          <div class="about-content">
+            <span class="eyebrow">About Apex Academy</span>
+            <h2>More Than a Tutor — A Structured Academic System</h2>
+            <span class="gold-divider"></span>
+            <p>Most students in Addis Ababa struggle because informal tutoring lacks structure, consistency, and
+              accountability. Apex Academy was built to change that — with a curriculum-driven approach, professional
+              reporting, and a learning environment designed to produce measurable academic improvement.</p>
+            <ul class="highlight-list">
+              <li><span class="check">✦</span> Led by an English BA and Journalism MA graduate with deep expertise in
+                academic English and research writing</li>
+              <li><span class="check">✦</span> Data-driven tracking: every student's progress is monitored, analyzed,
+                and reported monthly</li>
+              <li><span class="check">✦</span> Exam-focused: curriculum is directly aligned with Grade 10 and Grade 12
+                national examination requirements</li>
+              <li><span class="check">✦</span> Small-group classes ensure every student receives individual attention
+              </li>
+              <li><span class="check">✦</span> Hybrid model — attend in person in Betel or join live online sessions
+              </li>
+            </ul>
+            <div style="margin-top:2rem;">
+              <a href="#" onclick="showPage('about')" class="btn btn-dark">Learn More About Us</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- PROGRAMS PREVIEW -->
+    <section id="programs" style="background: var(--white);">
+      <div class="container">
+        <div class="section-header center reveal">
+          <span class="eyebrow">Academic Programs</span>
+          <h2>Structured Learning for Every Grade</h2>
+          <span class="gold-divider" style="margin:1.25rem auto;"></span>
+          <p>From foundational skills to university-level exam preparation — our programs are designed to take students
+            from where they are to where they need to be.</p>
+        </div>
+        <div class="grid-3">
+          <div class="program-card reveal">
+            <div class="program-icon">📘</div>
+            <div class="program-tag">Grade 6–8</div>
+            <h3>Academic Foundations</h3>
+            <p>Building strong English grammar, reading comprehension, and mathematics fundamentals that will carry
+              students through all future grades.</p>
+            <ul class="program-features">
+              <li>English grammar & vocabulary</li>
+              <li>Reading & writing skills</li>
+              <li>Core mathematics</li>
+              <li>Study skills development</li>
+            </ul>
+          </div>
+          <div class="program-card reveal reveal-delay-1">
+            <div class="program-icon">📗</div>
+            <div class="program-tag">Grade 9–10</div>
+            <h3>National Exam Preparation</h3>
+            <p>Intensive preparation for the Grade 10 National Examination with past paper analysis, targeted practice,
+              and timed test simulations.</p>
+            <ul class="program-features">
+              <li>Grade 10 exam alignment</li>
+              <li>Past paper deep analysis</li>
+              <li>Timed exam simulations</li>
+              <li>Score tracking & forecasting</li>
+            </ul>
+          </div>
+          <div class="program-card reveal reveal-delay-2">
+            <div class="program-icon">📕</div>
+            <div class="program-tag">Grade 11–12</div>
+            <h3>University Readiness</h3>
+            <p>Advanced academic English, university-level essay writing, and Grade 12 final exam preparation to secure
+              top university placement.</p>
+            <ul class="program-features">
+              <li>Grade 12 final exam prep</li>
+              <li>Academic essay writing</li>
+              <li>Advanced mathematics</li>
+              <li>Public speaking development</li>
+            </ul>
+          </div>
+        </div>
+        <div style="text-align:center; margin-top:3rem;" class="reveal">
+          <a href="#" onclick="showPage('programs')" class="btn btn-dark btn-lg">View All Programs & Pricing</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- METHODOLOGY PREVIEW -->
+    <section id="methodology"
+      style="background: var(--navy); color: var(--white); position: relative; overflow: hidden; padding: 6rem 0;">
+      <div
+        style="position:absolute;inset:0;background-image:linear-gradient(rgba(200,151,42,0.04) 1px, transparent 1px),linear-gradient(90deg, rgba(200,151,42,0.04) 1px, transparent 1px);background-size:60px 60px;pointer-events:none;">
+      </div>
+      <div class="container" style="position:relative;z-index:2;">
+        <div class="grid-2">
+          <div>
+            <span class="eyebrow">Our Methodology</span>
+            <h2 style="color:var(--white);">Not Just Teaching — A Performance System</h2>
+            <span class="gold-divider"></span>
+            <p style="color:rgba(255,255,255,0.6); margin-bottom:3rem;">Every student at Apex Academy is tracked,
+              measured, and supported with a structured learning system that goes far beyond what any informal tutor can
+              offer.</p>
+            <div class="method-step">
+              <div class="step-num">01</div>
+              <h4>Free Diagnostic Assessment</h4>
+              <p style="color:rgba(255,255,255,0.55);">Every student begins with a comprehensive assessment to identify
+                exact knowledge gaps across English and Mathematics.</p>
+            </div>
+            <div class="method-step">
+              <div class="step-num">02</div>
+              <h4>Personalized Learning Plan</h4>
+              <p style="color:rgba(255,255,255,0.55);">Based on assessment results, each student receives a targeted
+                learning plan aligned to their grade and exam timeline.</p>
+            </div>
+            <div class="method-step">
+              <div class="step-num">03</div>
+              <h4>Structured Small-Group Instruction</h4>
+              <p style="color:rgba(255,255,255,0.55);">Students learn in focused small groups, ensuring engagement,
+                discussion, and individual attention from the instructor.</p>
+            </div>
+            <div class="method-step">
+              <div class="step-num">04</div>
+              <h4>Monthly Analytics Report to Parents</h4>
+              <p style="color:rgba(255,255,255,0.55);">Parents receive a detailed report every month covering
+                attendance, homework completion, test scores, and improvement trajectory.</p>
+            </div>
+          </div>
+          <div>
+            <div class="analytics-card">
+              <div class="analytics-title">📊 Sample Monthly Performance Report</div>
+              <div style="margin-bottom:1.25rem;">
+                <div class="metric-row" style="border-bottom:1px solid rgba(255,255,255,0.06);">
+                  <span class="metric-label">Student</span>
+                  <span class="metric-value">Meron T. — Grade 10</span>
+                </div>
+                <div class="metric-row" style="border-bottom:1px solid rgba(255,255,255,0.06);">
+                  <span class="metric-label">Attendance Rate</span>
+                  <span class="metric-value" style="color:var(--gold-light);">94%</span>
+                </div>
+                <div class="metric-row" style="border-bottom:1px solid rgba(255,255,255,0.06);">
+                  <span class="metric-label">Homework Completion</span>
+                  <span class="metric-value" style="color:var(--gold-light);">100%</span>
+                </div>
+                <div class="metric-row" style="border-bottom:1px solid rgba(255,255,255,0.06);">
+                  <span class="metric-label">English Score</span>
+                  <span class="metric-value">78 → 91 &nbsp;<span
+                      style="color:var(--gold-light); font-size:0.8rem;">+13pts</span></span>
+                </div>
+                <div class="metric-row" style="border-bottom:1px solid rgba(255,255,255,0.06);">
+                  <span class="metric-label">Mathematics Score</span>
+                  <span class="metric-value">65 → 82 &nbsp;<span
+                      style="color:var(--gold-light); font-size:0.8rem;">+17pts</span></span>
+                </div>
+              </div>
+              <div style="color:rgba(255,255,255,0.4); font-size:0.8rem; margin-bottom:0.5rem;">English Progress</div>
+              <div class="metric-bar-wrap">
+                <div class="metric-bar" style="width:91%;"></div>
+              </div>
+              <div style="color:rgba(255,255,255,0.4); font-size:0.8rem; margin-top:0.75rem; margin-bottom:0.5rem;">
+                Mathematics Progress</div>
+              <div class="metric-bar-wrap">
+                <div class="metric-bar" style="width:82%;"></div>
+              </div>
+              <div class="report-badge">📧 Report delivered to parent every month</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- DIFFERENTIATORS -->
+    <section id="differentiators">
+      <div class="container">
+        <div class="section-header center reveal">
+          <span class="eyebrow">Why Apex Academy</span>
+          <h2>What Sets Us Apart from Every Other Tutor in Addis Ababa</h2>
+          <span class="gold-divider" style="margin:1.25rem auto;"></span>
+          <p>We are not an informal tutoring service. We are a structured academic institution designed for serious
+            student outcomes.</p>
+        </div>
+        <div class="diff-grid">
+          <div class="diff-card reveal">
+            <div class="diff-icon">👥</div>
+            <h4>Small Group Learning</h4>
+            <p>Maximum 8–10 students per group. Individual attention, peer discussion, and focused teaching — every
+              session.</p>
+          </div>
+          <div class="diff-card reveal reveal-delay-1">
+            <div class="diff-icon">📋</div>
+            <h4>Exam-Aligned Curriculum</h4>
+            <p>Every lesson is built around Grade 10 and Grade 12 national examination requirements. No wasted time.</p>
+          </div>
+          <div class="diff-card reveal reveal-delay-2">
+            <div class="diff-icon">📊</div>
+            <h4>Monthly Analytics Reports</h4>
+            <p>Parents receive detailed performance data including scores, attendance, and improvement trends every
+              single month.</p>
+          </div>
+          <div class="diff-card reveal reveal-delay-3">
+            <div class="diff-icon">✅</div>
+            <h4>Attendance Tracking</h4>
+            <p>Every session is tracked. Parents are notified immediately of any absences — accountability from day one.
+            </p>
+          </div>
+          <div class="diff-card reveal">
+            <div class="diff-icon">📝</div>
+            <h4>Homework Monitoring</h4>
+            <p>Assignments are issued, collected, and reviewed every week. Completion rates are included in monthly
+              reports.</p>
+          </div>
+          <div class="diff-card reveal reveal-delay-1">
+            <div class="diff-icon">🎥</div>
+            <h4>Recorded Lessons</h4>
+            <p>All sessions are recorded. Students can revisit any lesson for revision before exams, at no extra charge.
+            </p>
+          </div>
+          <div class="diff-card reveal reveal-delay-2">
+            <div class="diff-icon">✍️</div>
+            <h4>English Writing Excellence</h4>
+            <p>Taught by an English BA and Journalism MA graduate — academic writing skills that stand out in national
+              exams.</p>
+          </div>
+          <div class="diff-card reveal reveal-delay-3">
+            <div class="diff-icon">🎤</div>
+            <h4>Confidence & Public Speaking</h4>
+            <p>Students develop the ability to articulate ideas clearly — a critical skill for university, career, and
+              life.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- TESTIMONIALS -->
+    <section id="testimonials" style="background:var(--white);">
+      <div class="container">
+        <div class="section-header center reveal">
+          <span class="eyebrow">Parent & Student Reviews</span>
+          <h2>Results That Speak for Themselves</h2>
+          <span class="gold-divider" style="margin:1.25rem auto;"></span>
+        </div>
+        <div class="grid-3">
+          <div class="testimonial-card reveal">
+            <div class="stars">★★★★★</div>
+            <blockquote>"Before Apex Academy, my daughter was failing English consistently. After just three months, her
+              exam scores improved by over 20 points. The monthly reports helped me understand exactly where she was
+              improving and where she still needed work. This is not a tutoring center — it is a proper academic
+              program."</blockquote>
+            <div class="testimonial-author">
+              <div class="author-avatar">H</div>
+              <div>
+                <div class="author-name">Hirut Bekele</div>
+                <div class="author-role">Parent of Grade 10 Student</div>
+              </div>
+            </div>
+          </div>
+          <div class="testimonial-card reveal reveal-delay-1">
+            <div class="stars">★★★★★</div>
+            <blockquote>"I joined Apex Academy six months before my Grade 12 national exam. The structure was completely
+              different from anything I had experienced before. Every lesson was focused, every assignment was reviewed,
+              and I always knew exactly what topics I needed to master. I passed with distinction and received
+              university placement in my first choice."</blockquote>
+            <div class="testimonial-author">
+              <div class="author-avatar">Y</div>
+              <div>
+                <div class="author-name">Yonas Tadesse</div>
+                <div class="author-role">Grade 12 Graduate, 2024</div>
+              </div>
+            </div>
+          </div>
+          <div class="testimonial-card reveal reveal-delay-2">
+            <div class="stars">★★★★★</div>
+            <blockquote>"What impressed me most is the data-driven reporting. Every month, I receive a detailed
+              breakdown of my son's attendance, scores, and homework completion. I can see his progress clearly. No
+              other academy in Addis does this. It gives me confidence as a parent that my investment in his education
+              is being treated seriously."</blockquote>
+            <div class="testimonial-author">
+              <div class="author-avatar">A</div>
+              <div>
+                <div class="author-name">Almaz Girma</div>
+                <div class="author-role">Parent of Grade 9 Student</div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- QUICK FAQ -->
+    <section id="faq">
+      <div class="container" style="max-width:760px;">
+        <div class="section-header center reveal">
+          <span class="eyebrow">Frequently Asked Questions</span>
+          <h2>Everything Parents Want to Know</h2>
+          <span class="gold-divider" style="margin:1.25rem auto;"></span>
+        </div>
+        <div class="faq-list reveal">
+          <div class="faq-item">
+            <button class="faq-question" onclick="toggleFaq(this)">Where is Apex Academy located? <span
+                class="faq-icon">+</span></button>
+            <div class="faq-answer">Apex Academy is located in Betel, Addis Ababa, Ethiopia. We also offer fully live
+              online classes for students who prefer to learn from home or are outside of Addis Ababa. Both modes use
+              the same curriculum, tracking, and reporting system.</div>
+          </div>
+          <div class="faq-item">
+            <button class="faq-question" onclick="toggleFaq(this)">What grades do you accept? <span
+                class="faq-icon">+</span></button>
+            <div class="faq-answer">We accept students from Grade 6 through Grade 12. Each grade level has a tailored
+              program aligned to their specific curriculum and examination requirements.</div>
+          </div>
+          <div class="faq-item">
+            <button class="faq-question" onclick="toggleFaq(this)">What is the Free Assessment Test? <span
+                class="faq-icon">+</span></button>
+            <div class="faq-answer">The Free Assessment Test is a comprehensive diagnostic evaluation that identifies
+              each student's current level in English and Mathematics. It is completely free and carries no obligation.
+              Results are shared with parents within 48 hours, along with a recommended learning plan.</div>
+          </div>
+          <div class="faq-item">
+            <button class="faq-question" onclick="toggleFaq(this)">How many students are in each class? <span
+                class="faq-icon">+</span></button>
+            <div class="faq-answer">All classes at Apex Academy are structured as small groups with a maximum of 8–10
+              students per group. This ensures every student receives focused attention and no one is left behind in a
+              crowded classroom.</div>
+          </div>
+          <div class="faq-item">
+            <button class="faq-question" onclick="toggleFaq(this)">What is included in the monthly report? <span
+                class="faq-icon">+</span></button>
+            <div class="faq-answer">Every month, parents receive a detailed performance report covering: attendance
+              record, homework submission and completion rate, in-class test scores, progress compared to the previous
+              month, and instructor observations and recommendations.</div>
+          </div>
+          <div class="faq-item">
+            <button class="faq-question" onclick="toggleFaq(this)">Can my child access recorded lessons? <span
+                class="faq-icon">+</span></button>
+            <div class="faq-answer">Yes. All class sessions are recorded and made available to enrolled students for
+              personal revision. This is especially useful during exam preparation periods and before national
+              examinations.</div>
+          </div>
+          <div class="faq-item">
+            <button class="faq-question" onclick="toggleFaq(this)">How do I enroll my child? <span
+                class="faq-icon">+</span></button>
+            <div class="faq-answer">Enrollment begins with the Free Assessment Test. Book a session through our website
+              or contact us directly. After the assessment, we'll recommend the most appropriate program and guide you
+              through the enrollment process. Seats are limited, so early booking is strongly recommended.</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CTA BANNER -->
+    <section
+      style="background: linear-gradient(135deg, var(--gold) 0%, var(--gold-light) 100%); padding: 5rem 0; text-align: center;">
+      <div class="container">
+        <span
+          style="font-family:'DM Mono',monospace; font-size:0.72rem; letter-spacing:0.18em; text-transform:uppercase; color:var(--navy-mid); opacity:0.7; display:block; margin-bottom:1rem;">Limited
+          Enrollment Open Now</span>
+        <h2 style="color:var(--navy); margin-bottom:1rem;">Ready to Begin Your Child's Academic Transformation?</h2>
+        <p style="color:var(--navy-mid); opacity:0.8; max-width:520px; margin:0 auto 2rem;">Start with a free,
+          no-obligation diagnostic assessment. We will identify exactly where your child stands and how we can help them
+          achieve their full academic potential.</p>
+        <a href="#" onclick="showPage('assessment')" class="btn btn-dark btn-lg">Book Free Assessment Now</a>
+        <p style="margin-top:1.25rem; font-size:0.82rem; color:var(--navy-mid); opacity:0.7;">⚡ Seats fill quickly each
+          term — secure your child's place today</p>
+      </div>
+    </section>
+
+  </div><!-- /page-home -->
+
+  <!-- ══════════════════════════════════════════
+     ABOUT PAGE
+══════════════════════════════════════════ -->
+  <div id="page-about" class="page-section">
+
+    <div style="background:var(--navy); padding:8rem 0 5rem; position:relative; overflow:hidden;">
+      <div
+        style="position:absolute;inset:0;background-image:linear-gradient(rgba(200,151,42,0.04) 1px, transparent 1px),linear-gradient(90deg, rgba(200,151,42,0.04) 1px, transparent 1px);background-size:60px 60px;">
+      </div>
+      <div class="container" style="position:relative;z-index:2;">
+        <span class="eyebrow">About Apex Academy</span>
+        <h1 style="color:var(--white); max-width:700px;">Built to Raise the Standard of Academic Education in Ethiopia
+        </h1>
+        <p style="color:rgba(255,255,255,0.6); max-width:540px; margin-top:1rem; font-size:1.05rem;">A structured,
+          professional, and accountable alternative to the informal tutoring market — designed from the ground up for
+          serious academic outcomes.</p>
+      </div>
+    </div>
+
+    <section>
+      <div class="container">
+        <div class="grid-2">
+          <div>
+            <span class="eyebrow">Our Story</span>
+            <h2>Founded on Academic Excellence and Professional Standards</h2>
+            <span class="gold-divider"></span>
+            <p style="margin-bottom:1.25rem;">Apex Academy was established in Betel, Addis Ababa, after years of
+              observing a persistent gap between what students needed and what the informal tutoring market was
+              providing. Students were paying for tutoring but not experiencing systematic improvement. Parents had no
+              visibility into their children's progress. Exam preparation was scattered and inconsistent.</p>
+            <p style="margin-bottom:1.25rem;">We built Apex Academy to be fundamentally different: a structured academic
+              institution with professional reporting, curriculum-aligned instruction, and a genuine commitment to
+              measurable student outcomes.</p>
+            <p>From day one, every element of Apex Academy has been designed with one question in mind: what does this
+              student need to succeed in their national examination and in university?</p>
+          </div>
+          <div class="about-img-block">
+            <div class="about-img-main" style="aspect-ratio:5/4;">
+              <div class="about-img-overlay"></div>
+              <div class="about-inner-letter">A</div>
+            </div>
+            <div class="about-credential-card">
+              <div class="cred-title">Lead Instructor</div>
+              <div class="cred-item">BA — English Language</div>
+              <div class="cred-sub">Academic English & Writing</div>
+              <div class="cred-item" style="margin-top:0.65rem;">MA — Journalism</div>
+              <div class="cred-sub">Communication & Research</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section style="background:var(--white);">
+      <div class="container">
+        <div class="section-header center">
+          <span class="eyebrow">Academic Credentials</span>
+          <h2>Led by Qualified, Experienced Educators</h2>
+          <span class="gold-divider" style="margin:1.25rem auto;"></span>
+          <p>Apex Academy is led by a graduate with both undergraduate and postgraduate academic credentials in English
+            language and communication — not a self-proclaimed tutor, but a trained academic professional.</p>
+        </div>
+        <div style="display:grid; grid-template-columns:repeat(3,1fr); gap:2rem; margin-top:3rem;">
+          <div
+            style="padding:2rem; background:var(--cream); border-radius:var(--radius-lg); border:1px solid var(--border); text-align:center;">
+            <div style="font-size:2.5rem; margin-bottom:1rem;">🎓</div>
+            <h3 style="font-size:1.35rem; margin-bottom:0.5rem;">BA in English Language</h3>
+            <p style="font-size:0.88rem;">Specialized training in academic English, grammar systems, literature, and
+              linguistic analysis — the foundation for superior English instruction.</p>
+          </div>
+          <div
+            style="padding:2rem; background:var(--cream); border-radius:var(--radius-lg); border:1px solid var(--border); text-align:center;">
+            <div style="font-size:2.5rem; margin-bottom:1rem;">📰</div>
+            <h3 style="font-size:1.35rem; margin-bottom:0.5rem;">MA in Journalism</h3>
+            <p style="font-size:0.88rem;">Postgraduate research, professional writing, and communication expertise —
+              enabling a uniquely rigorous approach to English writing and comprehension.</p>
+          </div>
+          <div
+            style="padding:2rem; background:var(--cream); border-radius:var(--radius-lg); border:1px solid var(--border); text-align:center;">
+            <div style="font-size:2.5rem; margin-bottom:1rem;">📊</div>
+            <h3 style="font-size:1.35rem; margin-bottom:0.5rem;">Data-Driven Approach</h3>
+            <p style="font-size:0.88rem;">Academic research training applied to student performance tracking — every
+              student's progress is measured, analyzed, and communicated to parents monthly.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section style="background:var(--navy); color:var(--white); position:relative; overflow:hidden;">
+      <div
+        style="position:absolute;inset:0;background-image:linear-gradient(rgba(200,151,42,0.04) 1px, transparent 1px),linear-gradient(90deg, rgba(200,151,42,0.04) 1px, transparent 1px);background-size:60px 60px;">
+      </div>
+      <div class="container" style="position:relative;z-index:2;">
+        <div class="section-header center">
+          <span class="eyebrow">Our Mission</span>
+          <h2 style="color:var(--white);">Our Mission, Vision & Values</h2>
+          <span class="gold-divider" style="margin:1.25rem auto;"></span>
+        </div>
+        <div style="display:grid; grid-template-columns:repeat(3,1fr); gap:2rem; margin-top:1rem;">
+          <div
+            style="background:rgba(255,255,255,0.04); border:1px solid rgba(200,151,42,0.15); border-radius:var(--radius-lg); padding:2rem;">
+            <div style="font-size:1.75rem; margin-bottom:1rem;">🎯</div>
+            <h4 style="color:var(--gold); margin-bottom:0.75rem; font-family:'DM Sans',sans-serif; font-weight:600;">
+              Mission</h4>
+            <p style="color:rgba(255,255,255,0.6); font-size:0.9rem;">To provide structured, accountable, and
+              high-quality English and Mathematics education to Ethiopian secondary school students — preparing them for
+              national examinations and the demands of university-level academic life.</p>
+          </div>
+          <div
+            style="background:rgba(255,255,255,0.04); border:1px solid rgba(200,151,42,0.15); border-radius:var(--radius-lg); padding:2rem;">
+            <div style="font-size:1.75rem; margin-bottom:1rem;">🔭</div>
+            <h4 style="color:var(--gold); margin-bottom:0.75rem; font-family:'DM Sans',sans-serif; font-weight:600;">
+              Vision</h4>
+            <p style="color:rgba(255,255,255,0.6); font-size:0.9rem;">To become the most trusted academic excellence
+              center in Addis Ababa — known for professional standards, measurable outcomes, and producing students who
+              excel in examinations, universities, and professional careers.</p>
+          </div>
+          <div
+            style="background:rgba(255,255,255,0.04); border:1px solid rgba(200,151,42,0.15); border-radius:var(--radius-lg); padding:2rem;">
+            <div style="font-size:1.75rem; margin-bottom:1rem;">⚖️</div>
+            <h4 style="color:var(--gold); margin-bottom:0.75rem; font-family:'DM Sans',sans-serif; font-weight:600;">
+              Values</h4>
+            <p style="color:rgba(255,255,255,0.6); font-size:0.9rem;">Academic integrity, professional accountability,
+              respect for every student's potential, transparent communication with parents, and an unwavering
+              commitment to measurable academic improvement.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section style="text-align:center;">
+      <div class="container" style="max-width:640px;">
+        <span class="eyebrow">Join Apex Academy</span>
+        <h2>Begin With a Free Assessment</h2>
+        <span class="gold-divider" style="margin:1.25rem auto;"></span>
+        <p style="margin-bottom:2rem;">The first step is completely free. Book your child's diagnostic assessment today
+          and receive a full performance report within 48 hours — with no obligation to enroll.</p>
+        <a href="#" onclick="showPage('assessment')" class="btn btn-primary btn-lg">Book Free Assessment</a>
+      </div>
+    </section>
+
+  </div><!-- /page-about -->
+
+  <!-- ══════════════════════════════════════════
+     PROGRAMS PAGE
+══════════════════════════════════════════ -->
+  <div id="page-programs" class="page-section">
+
+    <div style="background:var(--navy); padding:8rem 0 5rem; position:relative; overflow:hidden;">
+      <div
+        style="position:absolute;inset:0;background-image:linear-gradient(rgba(200,151,42,0.04) 1px, transparent 1px),linear-gradient(90deg, rgba(200,151,42,0.04) 1px, transparent 1px);background-size:60px 60px;">
+      </div>
+      <div class="container" style="position:relative;z-index:2;">
+        <span class="eyebrow">Academic Programs</span>
+        <h1 style="color:var(--white); max-width:700px;">A Program for Every Grade. A Path to Every Goal.</h1>
+        <p style="color:rgba(255,255,255,0.6); max-width:560px; margin-top:1rem;">Whether your child needs foundational
+          strengthening or intensive exam preparation, every Apex Academy program is structured, exam-aligned, and
+          professionally delivered.</p>
+      </div>
+    </div>
+
+    <section>
+      <div class="container">
+        <div class="section-header center">
+          <span class="eyebrow">Grade 6–8 Program</span>
+          <h2>Academic Foundations Program</h2>
+          <span class="gold-divider" style="margin:1.25rem auto;"></span>
+          <p>The strongest buildings require the strongest foundations. For Grade 6–8 students, Apex Academy focuses on
+            building core language and mathematics competencies that will determine success in all future grades.</p>
+        </div>
+        <div class="grid-2" style="margin-top:3rem;">
+          <div>
+            <h3 style="margin-bottom:1.5rem;">English Program — Grade 6–8</h3>
+            <ul class="highlight-list">
+              <li><span class="check">✦</span> Systematic English grammar instruction and application</li>
+              <li><span class="check">✦</span> Reading comprehension with analytical questioning</li>
+              <li><span class="check">✦</span> Structured paragraph and essay writing introduction</li>
+              <li><span class="check">✦</span> Vocabulary development through contextual learning</li>
+              <li><span class="check">✦</span> Oral communication and basic public speaking skills</li>
+              <li><span class="check">✦</span> Study habits and academic note-taking</li>
+            </ul>
+          </div>
+          <div>
+            <h3 style="margin-bottom:1.5rem;">Mathematics Program — Grade 6–8</h3>
+            <ul class="highlight-list">
+              <li><span class="check">✦</span> Number systems, fractions, decimals, and percentages</li>
+              <li><span class="check">✦</span> Introduction to algebra and variables</li>
+              <li><span class="check">✦</span> Geometry fundamentals and measurement</li>
+              <li><span class="check">✦</span> Problem-solving strategies and logical reasoning</li>
+              <li><span class="check">✦</span> Data interpretation and basic statistics</li>
+              <li><span class="check">✦</span> Exam technique and time management in mathematics</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section style="background:var(--white);">
+      <div class="container">
+        <div class="section-header center">
+          <span class="eyebrow">Grade 9–10 Program</span>
+          <h2>National Exam Preparation Program</h2>
+          <span class="gold-divider" style="margin:1.25rem auto;"></span>
+          <p>The Grade 10 National Examination is one of the most critical academic milestones in an Ethiopian student's
+            life. Our Grade 9–10 program is specifically engineered to maximize exam performance.</p>
+        </div>
+        <div class="grid-2" style="margin-top:3rem;">
+          <div>
+            <h3 style="margin-bottom:1.5rem;">English — Grade 9–10</h3>
+            <ul class="highlight-list">
+              <li><span class="check">✦</span> Past paper analysis and pattern recognition</li>
+              <li><span class="check">✦</span> Academic essay writing with marking-scheme alignment</li>
+              <li><span class="check">✦</span> Reading comprehension speed and accuracy training</li>
+              <li><span class="check">✦</span> Grammar and language use examination techniques</li>
+              <li><span class="check">✦</span> Timed exam simulations every two weeks</li>
+              <li><span class="check">✦</span> Score tracking and improvement forecasting</li>
+            </ul>
+          </div>
+          <div>
+            <h3 style="margin-bottom:1.5rem;">Mathematics — Grade 9–10</h3>
+            <ul class="highlight-list">
+              <li><span class="check">✦</span> Full Grade 10 curriculum coverage with exam weighting</li>
+              <li><span class="check">✦</span> Algebraic equations, functions, and graphs</li>
+              <li><span class="check">✦</span> Trigonometry and geometry proof techniques</li>
+              <li><span class="check">✦</span> Statistics, probability, and data analysis</li>
+              <li><span class="check">✦</span> Common error analysis and correction strategies</li>
+              <li><span class="check">✦</span> Past exam papers: 5+ years of practice sets</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section>
+      <div class="container">
+        <div class="section-header center">
+          <span class="eyebrow">Grade 11–12 Program</span>
+          <h2>University Readiness Program</h2>
+          <span class="gold-divider" style="margin:1.25rem auto;"></span>
+          <p>The Grade 12 University Entrance Examination determines the entire trajectory of a student's higher
+            education. Our most intensive program is built for students who refuse to leave their future to chance.</p>
+        </div>
+        <div class="grid-2" style="margin-top:3rem;">
+          <div>
+            <h3 style="margin-bottom:1.5rem;">English — Grade 11–12</h3>
+            <ul class="highlight-list">
+              <li><span class="check">✦</span> Advanced academic essay and report writing</li>
+              <li><span class="check">✦</span> University-level English comprehension and analysis</li>
+              <li><span class="check">✦</span> Argumentative and persuasive writing mastery</li>
+              <li><span class="check">✦</span> Grammar at advanced examination level</li>
+              <li><span class="check">✦</span> Critical thinking and structured argument building</li>
+              <li><span class="check">✦</span> Public speaking and formal presentation skills</li>
+            </ul>
+          </div>
+          <div>
+            <h3 style="margin-bottom:1.5rem;">Mathematics — Grade 11–12</h3>
+            <ul class="highlight-list">
+              <li><span class="check">✦</span> Calculus: limits, derivatives, and integrals</li>
+              <li><span class="check">✦</span> Advanced algebra and complex number systems</li>
+              <li><span class="check">✦</span> Vectors, matrices, and linear transformations</li>
+              <li><span class="check">✦</span> University entrance examination past papers (7+ years)</li>
+              <li><span class="check">✦</span> Intensive exam simulation schedule</li>
+              <li><span class="check">✦</span> Department-specific preparation (Engineering, Medicine, etc.)</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section style="background:var(--navy); color:var(--white); position:relative; overflow:hidden;">
+      <div
+        style="position:absolute;inset:0;background-image:linear-gradient(rgba(200,151,42,0.04) 1px, transparent 1px),linear-gradient(90deg, rgba(200,151,42,0.04) 1px, transparent 1px);background-size:60px 60px;">
+      </div>
+      <div class="container" style="position:relative;z-index:2;">
+        <div class="section-header center">
+          <span class="eyebrow">Hybrid Learning</span>
+          <h2 style="color:var(--white);">Physical & Online — Your Choice</h2>
+          <span class="gold-divider" style="margin:1.25rem auto;"></span>
+          <p style="color:rgba(255,255,255,0.6);">All Apex Academy programs are available in two formats — and both
+            receive exactly the same quality of instruction, tracking, and reporting.</p>
+        </div>
+        <div style="display:grid; grid-template-columns:1fr 1fr; gap:2rem; margin-top:2rem;">
+          <div
+            style="background:rgba(255,255,255,0.04); border:1px solid rgba(200,151,42,0.15); border-radius:var(--radius-lg); padding:2.5rem;">
+            <div style="font-size:2rem; margin-bottom:1rem;">🏫</div>
+            <h3 style="color:var(--white); margin-bottom:0.75rem; font-size:1.5rem;">In-Person Classes</h3>
+            <p style="color:rgba(255,255,255,0.6); margin-bottom:1.5rem;">Located in Betel, Addis Ababa. Small classroom
+              environment with direct instructor interaction, whiteboard learning, and peer group engagement.</p>
+            <ul style="list-style:none; color:rgba(255,255,255,0.6); font-size:0.88rem;">
+              <li style="padding:0.4rem 0; border-bottom:1px solid rgba(255,255,255,0.06); display:flex; gap:0.5rem;">
+                <span style="color:var(--gold);">→</span> Direct face-to-face instruction
+              </li>
+              <li style="padding:0.4rem 0; border-bottom:1px solid rgba(255,255,255,0.06); display:flex; gap:0.5rem;">
+                <span style="color:var(--gold);">→</span> Structured classroom environment
+              </li>
+              <li style="padding:0.4rem 0; display:flex; gap:0.5rem;"><span style="color:var(--gold);">→</span> Betel,
+                Addis Ababa campus</li>
+            </ul>
+          </div>
+          <div
+            style="background:rgba(255,255,255,0.04); border:1px solid rgba(200,151,42,0.15); border-radius:var(--radius-lg); padding:2.5rem;">
+            <div style="font-size:2rem; margin-bottom:1rem;">💻</div>
+            <h3 style="color:var(--white); margin-bottom:0.75rem; font-size:1.5rem;">Online Live Classes</h3>
+            <p style="color:rgba(255,255,255,0.6); margin-bottom:1.5rem;">Fully live, interactive sessions conducted via
+              video platform. Same curriculum, same instructor, same tracking and monthly reports — from anywhere in
+              Ethiopia.</p>
+            <ul style="list-style:none; color:rgba(255,255,255,0.6); font-size:0.88rem;">
+              <li style="padding:0.4rem 0; border-bottom:1px solid rgba(255,255,255,0.06); display:flex; gap:0.5rem;">
+                <span style="color:var(--gold);">→</span> Live interactive sessions
+              </li>
+              <li style="padding:0.4rem 0; border-bottom:1px solid rgba(255,255,255,0.06); display:flex; gap:0.5rem;">
+                <span style="color:var(--gold);">→</span> Recorded for revision access
+              </li>
+              <li style="padding:0.4rem 0; display:flex; gap:0.5rem;"><span style="color:var(--gold);">→</span>
+                Available nationwide</li>
+            </ul>
+          </div>
+        </div>
+        <div style="text-align:center; margin-top:3rem;">
+          <a href="#" onclick="showPage('assessment')" class="btn btn-primary btn-lg">Begin With a Free Assessment</a>
+        </div>
+      </div>
+    </section>
+
+  </div><!-- /page-programs -->
+
+  <!-- ══════════════════════════════════════════
+     ASSESSMENT BOOKING PAGE
+══════════════════════════════════════════ -->
+  <div id="page-assessment" class="page-section">
+
+    <div style="background:var(--navy); padding:8rem 0 5rem; position:relative; overflow:hidden;">
+      <div
+        style="position:absolute;inset:0;background-image:linear-gradient(rgba(200,151,42,0.04) 1px, transparent 1px),linear-gradient(90deg, rgba(200,151,42,0.04) 1px, transparent 1px);background-size:60px 60px;">
+      </div>
+      <div class="container" style="position:relative;z-index:2;">
+        <span class="eyebrow">Free Assessment Test</span>
+        <h1 style="color:var(--white); max-width:700px;">Discover Exactly Where Your Child Stands — at No Cost</h1>
+        <p style="color:rgba(255,255,255,0.6); max-width:540px; margin-top:1rem;">Our Free Diagnostic Assessment
+          identifies precise knowledge gaps in English and Mathematics. Results delivered within 48 hours, with a
+          personalized learning recommendation.</p>
+      </div>
+    </div>
+
+    <section>
+      <div class="container">
+        <div class="grid-2">
+          <div class="assessment-benefits">
+            <span class="eyebrow">Why Book an Assessment</span>
+            <h3>The First Step to Academic Transformation</h3>
+            <p>Before any investment in education, every parent deserves clear, honest information about where their
+              child currently stands. Our Free Assessment provides exactly that.</p>
+            <div class="benefit-item">
+              <div class="benefit-num">01</div>
+              <div class="benefit-text">
+                <h4>Comprehensive Diagnostic Testing</h4>
+                <p>English and Mathematics assessment covering all core areas relevant to your child's current grade
+                  level and national examination requirements.</p>
+              </div>
+            </div>
+            <div class="benefit-item">
+              <div class="benefit-num">02</div>
+              <div class="benefit-text">
+                <h4>Detailed Results Report</h4>
+                <p>Within 48 hours, you receive a written report identifying exact strengths and specific gaps — with no
+                  vague generalities.</p>
+              </div>
+            </div>
+            <div class="benefit-item">
+              <div class="benefit-num">03</div>
+              <div class="benefit-text">
+                <h4>Personalized Learning Recommendation</h4>
+                <p>Based on assessment results, we provide a clear recommendation for the most appropriate program and
+                  learning mode for your child.</p>
+              </div>
+            </div>
+            <div class="benefit-item">
+              <div class="benefit-num">04</div>
+              <div class="benefit-text">
+                <h4>No Obligation to Enroll</h4>
+                <p>The assessment is completely free and entirely without pressure. If you choose not to enroll, the
+                  report is still yours — valuable regardless.</p>
+              </div>
+            </div>
+            <div class="urgency-banner">
+              <span>⚡</span>
+              <span>Limited assessment slots per week — booking is essential. Current availability: <strong>This week
+                  only</strong></span>
+            </div>
+          </div>
+          <div>
+            <div class="assessment-form-wrap">
+              <span class="eyebrow">Book Your Assessment</span>
+              <h2>Schedule a Free Assessment</h2>
+              <p>Complete the form below and we will contact you within 24 hours to confirm your assessment date and
+                time.</p>
+              <form id="assessment-form" onsubmit="handleFormSubmission(event, 'Assessment Booking')">
+                <div class="form-grid">
+                  <div class="form-group">
+                    <label>Parent / Guardian Full Name *</label>
+                    <input type="text" name="parent_name" placeholder="e.g. Almaz Bekele" required>
+                  </div>
+                  <div class="form-group">
+                    <label>Phone Number *</label>
+                    <input type="tel" name="phone" placeholder="+251 911 509 960" required>
+                  </div>
+                  <div class="form-group">
+                    <label>Student's Full Name *</label>
+                    <input type="text" name="student_name" placeholder="Student name" required>
+                  </div>
+                  <div class="form-group">
+                    <label>Current Grade *</label>
+                    <select name="grade" required>
+                      <option value="">Select Grade</option>
+                      <option>Grade 6</option>
+                      <option>Grade 7</option>
+                      <option>Grade 8</option>
+                      <option>Grade 9</option>
+                      <option>Grade 10</option>
+                      <option>Grade 11</option>
+                      <option>Grade 12</option>
+                    </select>
+                  </div>
+                  <div class="form-group">
+                    <label>Preferred Assessment Subject</label>
+                    <select name="subject">
+                      <option value="Both English & Maths">Both English & Maths (Recommended)</option>
+                      <option>English Only</option>
+                      <option>Mathematics Only</option>
+                    </select>
+                  </div>
+                  <div class="form-group">
+                    <label>Preferred Learning Mode</label>
+                    <select name="learning_mode">
+                      <option>In-Person (Betel, Addis Ababa)</option>
+                      <option>Online (Live via Video)</option>
+                      <option>Undecided</option>
+                    </select>
+                  </div>
+                  <div class="form-group full">
+                    <label>Email Address (for report delivery)</label>
+                    <input type="email" name="email" placeholder="parent@email.com">
+                  </div>
+                  <div class="form-group full">
+                    <label>How did you hear about Apex Academy?</label>
+                    <select name="heard_from">
+                      <option value="">Select...</option>
+                      <option>Word of mouth / referral</option>
+                      <option>Google search</option>
+                      <option>Social media</option>
+                      <option>WhatsApp / Telegram</option>
+                      <option>Other</option>
+                    </select>
+                  </div>
+                  <div class="form-group full">
+                    <label>Additional Notes (optional)</label>
+                    <textarea name="notes" rows="3"
+                      placeholder="Any specific concerns or subjects you'd like us to prioritize..."></textarea>
+                  </div>
+                </div>
+                <div style="margin-top:1.5rem;">
+                  <button type="submit" class="btn btn-primary btn-lg" style="width:100%;">Submit Booking Request
+                    →</button>
+                </div>
+                <p class="form-note">🔒 Your information is kept strictly confidential and never shared with third
+                  parties.</p>
+              </form>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section style="background:var(--white);">
+      <div class="container" style="max-width:760px;">
+        <div class="section-header center">
+          <span class="eyebrow">Assessment FAQ</span>
+          <h2>Common Questions About the Assessment</h2>
+          <span class="gold-divider" style="margin:1.25rem auto;"></span>
+        </div>
+        <div class="faq-list">
+          <div class="faq-item">
+            <button class="faq-question" onclick="toggleFaq(this)">How long does the assessment take? <span
+                class="faq-icon">+</span></button>
+            <div class="faq-answer">The diagnostic assessment typically takes 60–90 minutes, depending on the grade
+              level. Students complete both an English and Mathematics evaluation. There is no time pressure beyond what
+              would naturally be experienced in an exam setting.</div>
+          </div>
+          <div class="faq-item">
+            <button class="faq-question" onclick="toggleFaq(this)">Can the assessment be done online? <span
+                class="faq-icon">+</span></button>
+            <div class="faq-answer">Yes. The assessment can be completed in-person at our Betel campus or conducted
+              fully online via a supervised video session. Both options provide the same quality of evaluation and
+              result.</div>
+          </div>
+          <div class="faq-item">
+            <button class="faq-question" onclick="toggleFaq(this)">What happens after the assessment? <span
+                class="faq-icon">+</span></button>
+            <div class="faq-answer">Within 48 hours of the assessment, you receive a written report detailing your
+              child's performance, identified knowledge gaps, and a personalized program recommendation. We then
+              schedule a brief call to walk you through the results and answer any questions.</div>
+          </div>
+          <div class="faq-item">
+            <button class="faq-question" onclick="toggleFaq(this)">Is there any cost or obligation? <span
+                class="faq-icon">+</span></button>
+            <div class="faq-answer">The assessment is completely free. There is no obligation to enroll, no hidden fees,
+              and no pressure during the results discussion. We believe that transparent assessment is the right way to
+              begin any academic relationship.</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </div><!-- /page-assessment -->
+
+  <!-- ══════════════════════════════════════════
+     RESULTS & METHODOLOGY PAGE
+══════════════════════════════════════════ -->
+  <div id="page-results" class="page-section">
+
+    <div class="results-hero">
+      <div class="container" style="position:relative;z-index:2;">
+        <span class="eyebrow">Results & Methodology</span>
+        <h1 style="color:var(--white); max-width:700px;">A System Built for Measurable Academic Outcomes</h1>
+        <p style="color:rgba(255,255,255,0.6); max-width:560px; margin-top:1rem;">We do not rely on hope or good
+          intentions. Apex Academy's methodology is a structured, repeatable system that produces documented academic
+          improvement for every enrolled student.</p>
+      </div>
+    </div>
+
+    <section>
+      <div class="container">
+        <div class="section-header center">
+          <span class="eyebrow">Performance Data</span>
+          <h2>Our Students' Results</h2>
+          <span class="gold-divider" style="margin:1.25rem auto;"></span>
+          <p>Across our student cohorts, the data is clear: structured, accountable academic instruction produces
+            consistent, documented improvement.</p>
+        </div>
+        <div class="grid-4" style="margin-top:3rem;">
+          <div class="result-stat">
+            <div class="big-num">+<span>18</span></div>
+            <p>Average point improvement in English within the first 3 months</p>
+          </div>
+          <div class="result-stat">
+            <div class="big-num">+<span>21</span></div>
+            <p>Average point improvement in Mathematics within the first 3 months</p>
+          </div>
+          <div class="result-stat">
+            <div class="big-num"><span>94</span>%</div>
+            <p>Average student attendance rate across all programs</p>
+          </div>
+          <div class="result-stat">
+            <div class="big-num"><span>100</span>%</div>
+            <p>Parent reporting rate — every enrolled family receives monthly analytics</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section style="background:var(--navy); color:var(--white); position:relative; overflow:hidden;">
+      <div
+        style="position:absolute;inset:0;background-image:linear-gradient(rgba(200,151,42,0.04) 1px, transparent 1px),linear-gradient(90deg, rgba(200,151,42,0.04) 1px, transparent 1px);background-size:60px 60px;">
+      </div>
+      <div class="container" style="position:relative;z-index:2;">
+        <div class="section-header center">
+          <span class="eyebrow">Our Methodology</span>
+          <h2 style="color:var(--white);">The 5-Stage Apex Learning System</h2>
+          <span class="gold-divider" style="margin:1.25rem auto;"></span>
+        </div>
+        <div style="display:grid; grid-template-columns:1fr; max-width:700px; margin:3rem auto 0;">
+          <div class="method-step">
+            <div class="step-num">01</div>
+            <h4>Diagnostic Assessment</h4>
+            <p style="color:rgba(255,255,255,0.55);">Every student begins with a comprehensive free assessment
+              identifying precise strengths and gaps across English and Mathematics. No assumptions are made — all
+              instruction begins from an evidence-based baseline.</p>
+          </div>
+          <div class="method-step">
+            <div class="step-num">02</div>
+            <h4>Personalized Learning Plan</h4>
+            <p style="color:rgba(255,255,255,0.55);">Assessment results generate a structured learning plan tailored to
+              the student's grade, national examination timeline, and identified gaps. Parents receive a copy of this
+              plan upon enrollment.</p>
+          </div>
+          <div class="method-step">
+            <div class="step-num">03</div>
+            <h4>Structured Small-Group Instruction</h4>
+            <p style="color:rgba(255,255,255,0.55);">Small groups of 8–10 students per class ensure that every session
+              is focused and every student participates actively. Large-group anonymity is eliminated by design.</p>
+          </div>
+          <div class="method-step">
+            <div class="step-num">04</div>
+            <h4>Weekly Assessment & Homework Review</h4>
+            <p style="color:rgba(255,255,255,0.55);">Weekly in-class assessments and structured homework assignments are
+              issued, collected, and reviewed. Results feed directly into the monthly analytics report.</p>
+          </div>
+          <div class="method-step" style="padding-bottom:0; border-left:none;">
+            <div class="step-num">05</div>
+            <h4>Monthly Parent Analytics Report</h4>
+            <p style="color:rgba(255,255,255,0.55);">Every month, parents receive a full performance report: attendance
+              data, homework completion rates, test score trends, and instructor observations. Full transparency. Full
+              accountability.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section>
+      <div class="container">
+        <div class="section-header center">
+          <span class="eyebrow">What Parents Receive</span>
+          <h2>Monthly Analytics Report — Explained</h2>
+          <span class="gold-divider" style="margin:1.25rem auto;"></span>
+          <p>No other academy in Addis Ababa provides parents with the level of documented, data-driven insight that
+            Apex Academy delivers every single month.</p>
+        </div>
+        <div style="display:grid; grid-template-columns:1fr 1fr; gap:3rem; align-items:start; margin-top:3rem;">
+          <div>
+            <h3 style="margin-bottom:1.5rem;">Report Includes:</h3>
+            <ul class="highlight-list">
+              <li><span class="check">✦</span> <strong>Attendance Record</strong> — every session marked present or
+                absent, with dates</li>
+              <li><span class="check">✦</span> <strong>Homework Log</strong> — assignments issued, submitted, and
+                quality score for each</li>
+              <li><span class="check">✦</span> <strong>Test Score Summary</strong> — all in-class assessments for the
+                month with percentage scores</li>
+              <li><span class="check">✦</span> <strong>Monthly Progress Chart</strong> — visual score trajectory from
+                enrollment to current month</li>
+              <li><span class="check">✦</span> <strong>Instructor Observation</strong> — written narrative on student
+                attitude, participation, and focus</li>
+              <li><span class="check">✦</span> <strong>Action Recommendations</strong> — specific next steps for the
+                coming month</li>
+            </ul>
+          </div>
+          <div class="analytics-card" style="background:var(--navy);">
+            <div class="analytics-title">📊 Sample Monthly Report — Meron T., Grade 10</div>
+            <div>
+              <div class="metric-row">
+                <span class="metric-label">Month</span>
+                <span class="metric-value">March 2025</span>
+              </div>
+              <div class="metric-row">
+                <span class="metric-label">Sessions Attended</span>
+                <span class="metric-value">15 / 16 &nbsp;<span
+                    style="color:var(--gold-light);font-size:0.8rem;">94%</span></span>
+              </div>
+              <div class="metric-row">
+                <span class="metric-label">Homework Submitted</span>
+                <span class="metric-value">8 / 8 &nbsp;<span
+                    style="color:var(--gold-light);font-size:0.8rem;">100%</span></span>
+              </div>
+              <div class="metric-row">
+                <span class="metric-label">English Average</span>
+                <span class="metric-value">88% &nbsp;<span style="color:var(--gold-light);font-size:0.8rem;">↑ from
+                    71%</span></span>
+              </div>
+              <div class="metric-row">
+                <span class="metric-label">Mathematics Average</span>
+                <span class="metric-value">79% &nbsp;<span style="color:var(--gold-light);font-size:0.8rem;">↑ from
+                    62%</span></span>
+              </div>
+            </div>
+            <div style="margin-top:1.25rem; padding-top:1.25rem; border-top:1px solid rgba(255,255,255,0.08);">
+              <div style="color:rgba(255,255,255,0.5); font-size:0.78rem; margin-bottom:0.5rem;">Instructor Note:</div>
+              <div style="color:rgba(255,255,255,0.75); font-size:0.85rem; font-style:italic; line-height:1.7;">"Meron
+                has shown exceptional improvement in essay writing structure this month. Focus for April: timed
+                comprehension speed and algebraic word problems."</div>
+            </div>
+            <div class="report-badge">📧 Sent to parent every month — no exceptions</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section style="background:var(--cream);">
+      <div class="container">
+        <div class="section-header center">
+          <span class="eyebrow">Student Success Stories</span>
+          <h2>Real Results from Real Students</h2>
+          <span class="gold-divider" style="margin:1.25rem auto;"></span>
+        </div>
+        <div class="grid-3" style="margin-top:2rem;">
+          <div class="testimonial-card">
+            <div class="stars">★★★★★</div>
+            <blockquote>"My Grade 12 English score went from 58% to 87% in five months at Apex Academy. The essay
+              writing program was unlike anything else I had tried. I now write with structure, purpose, and confidence.
+              I was accepted to Addis Ababa University for my first-choice program."</blockquote>
+            <div class="testimonial-author">
+              <div class="author-avatar">S</div>
+              <div>
+                <div class="author-name">Samuel Assefa</div>
+                <div class="author-role">Grade 12 Graduate · AAU Placement 2024</div>
+              </div>
+            </div>
+          </div>
+          <div class="testimonial-card">
+            <div class="stars">★★★★★</div>
+            <blockquote>"My daughter was at risk of failing Grade 10 Mathematics. The diagnostic assessment identified
+              exactly which topics she had missed. Within four months of targeted instruction, she passed her national
+              exam with an 81%. We could not have achieved this with a regular tutor."</blockquote>
+            <div class="testimonial-author">
+              <div class="author-avatar">W</div>
+              <div>
+                <div class="author-name">Worknesh Hailu</div>
+                <div class="author-role">Parent of Grade 10 Student</div>
+              </div>
+            </div>
+          </div>
+          <div class="testimonial-card">
+            <div class="stars">★★★★★</div>
+            <blockquote>"The recorded lessons made the biggest difference for me during final exam preparation. I could
+              replay any class I needed and review topics I had struggled with. No other academy provided this. Combined
+              with the monthly reports, I always knew exactly what to study."</blockquote>
+            <div class="testimonial-author">
+              <div class="author-avatar">D</div>
+              <div>
+                <div class="author-name">Dawit Mekonnen</div>
+                <div class="author-role">Grade 11 Student</div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </div><!-- /page-results -->
+
+  <!-- ══════════════════════════════════════════
+     CONTACT PAGE
+══════════════════════════════════════════ -->
+  <div id="page-contact" class="page-section">
+
+    <section id="contact"
+      style="background:var(--navy); color:var(--white); padding-top:10rem; position:relative; overflow:hidden;">
+      <div
+        style="position:absolute;inset:0;background-image:linear-gradient(rgba(200,151,42,0.04) 1px, transparent 1px),linear-gradient(90deg, rgba(200,151,42,0.04) 1px, transparent 1px);background-size:60px 60px; pointer-events:none;">
+      </div>
+      <div class="container" style="position:relative;z-index:2;">
+        <div class="section-header center">
+          <span class="eyebrow">Contact Us</span>
+          <h2 style="color:var(--white);">Get in Touch with Apex Academy</h2>
+          <span class="gold-divider" style="margin:1.25rem auto;"></span>
+          <p style="color:rgba(255,255,255,0.6);">We welcome inquiries from parents and students. Contact us through any
+            of the channels below, or send us a message directly and we will respond within 24 hours.</p>
+        </div>
+        <div class="grid-2" style="margin-top:3rem; align-items:start;">
+          <div>
+            <div class="contact-info-card" style="margin-bottom:2rem;">
+              <div class="contact-row">
+                <span class="contact-icon">📍</span>
+                <div>
+                  <div class="contact-detail-label">Address</div>
+                  <div class="contact-detail-val">Betel, Addis Ababa, Ethiopia</div>
+                </div>
+              </div>
+              <div class="contact-row">
+                <span class="contact-icon">📞</span>
+                <div>
+                  <div class="contact-detail-label">Phone / WhatsApp</div>
+                  <div class="contact-detail-val">+251 911 509 960</div>
+                </div>
+              </div>
+              <div class="contact-row">
+                <span class="contact-icon">✉️</span>
+                <div>
+                  <div class="contact-detail-label">Email</div>
+                  <div class="contact-detail-val">info@apexacademy.et</div>
+                </div>
+              </div>
+              <div class="contact-row">
+                <span class="contact-icon">🕐</span>
+                <div>
+                  <div class="contact-detail-label">Office Hours</div>
+                  <div class="contact-detail-val">Monday – Saturday: 8:00 AM – 7:00 PM</div>
+                </div>
+              </div>
+              <div class="contact-row">
+                <span class="contact-icon">💬</span>
+                <div>
+                  <div class="contact-detail-label">Telegram / WhatsApp Channel</div>
+                  <div class="contact-detail-val">@ApexAcademyAddis</div>
+                </div>
+              </div>
+            </div>
+            <div
+              style="background:rgba(200,151,42,0.08); border:1px solid rgba(200,151,42,0.2); border-radius:var(--radius-lg); padding:1.75rem;">
+              <h4 style="color:var(--gold); margin-bottom:0.75rem; font-family:'DM Sans',sans-serif;">📋 Enrollment
+                Inquiries</h4>
+              <p style="color:rgba(255,255,255,0.6); font-size:0.9rem; margin-bottom:1rem;">To enroll your child or book
+                a Free Assessment Test, use the dedicated assessment booking page. For general inquiries, use the
+                contact form or reach us directly by phone or WhatsApp.</p>
+              <a href="#" onclick="showPage('assessment')" class="btn btn-primary">Book Free Assessment →</a>
+            </div>
+          </div>
+          <div>
+            <form id="contact-form" class="contact-form" onsubmit="handleFormSubmission(event, 'General Contact')">
+              <label>Full Name *</label>
+              <input type="text" name="name" placeholder="Your full name" required>
+              <label>Phone Number *</label>
+              <input type="tel" name="phone" placeholder="+251 911 509 960" required>
+              <label>Email Address</label>
+              <input type="email" name="email" placeholder="your@email.com">
+              <label>Subject</label>
+              <select name="subject"
+                style="background:rgba(255,255,255,0.07); border:1px solid rgba(255,255,255,0.12); border-radius:var(--radius); padding:0.8rem 1rem; color:rgba(255,255,255,0.7); font-family:'DM Sans',sans-serif; font-size:0.9rem; outline:none; width:100%; display:block; margin-bottom:1rem; transition:border-color 0.2s;">
+                <option style="background:var(--navy);">General Inquiry</option>
+                <option style="background:var(--navy);">Program Information</option>
+                <option style="background:var(--navy);">Pricing & Fees</option>
+                <option style="background:var(--navy);">Online Learning Setup</option>
+                <option style="background:var(--navy);">Partnership Inquiry</option>
+                <option style="background:var(--navy);">Other</option>
+              </select>
+              <label>Message *</label>
+              <textarea name="message" rows="5" placeholder="Please describe your inquiry..." required></textarea>
+              <button type="submit" class="btn btn-primary btn-lg" style="width:100%; margin-top:0.5rem;">Send Message
+                →</button>
+              <p style="color:rgba(255,255,255,0.3); font-size:0.78rem; text-align:center; margin-top:1rem;">We respond
+                to all inquiries within 24 hours.</p>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section style="background:var(--cream);">
+      <div class="container" style="max-width:760px;">
+        <div class="section-header center">
+          <span class="eyebrow">Quick Answers</span>
+          <h2>Contact FAQ</h2>
+          <span class="gold-divider" style="margin:1.25rem auto;"></span>
+        </div>
+        <div class="faq-list">
+          <div class="faq-item">
+            <button class="faq-question" onclick="toggleFaq(this)">What is the fastest way to reach Apex Academy? <span
+                class="faq-icon">+</span></button>
+            <div class="faq-answer">The fastest way to reach us is via phone or WhatsApp at +251 9XX XXX XXXX. We are
+              available Monday through Saturday, 8:00 AM to 7:00 PM. You can also message us via our Telegram channel
+              @ApexAcademyAddis.</div>
+          </div>
+          <div class="faq-item">
+            <button class="faq-question" onclick="toggleFaq(this)">How quickly do you respond to inquiries? <span
+                class="faq-icon">+</span></button>
+            <div class="faq-answer">We respond to all messages within 24 hours on business days. For urgent inquiries
+              regarding enrollment or assessment bookings, we recommend calling or messaging directly via WhatsApp for
+              the fastest response.</div>
+          </div>
+          <div class="faq-item">
+            <button class="faq-question" onclick="toggleFaq(this)">Can I visit the academy without an appointment? <span
+                class="faq-icon">+</span></button>
+            <div class="faq-answer">Yes, parents are welcome to visit our Betel campus during office hours
+              (Monday–Saturday, 8 AM–7 PM). However, we recommend scheduling a visit in advance so we can ensure a
+              member of our team is available to provide you with a full introduction and answer your questions
+              properly.</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </div><!-- /page-contact -->
+
+  <!-- ══════════════════════════════════════════
+     FOOTER (shared)
+══════════════════════════════════════════ -->
+  <footer>
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a href="#" onclick="showPage('home')" class="logo" style="margin-bottom:1rem; display:inline-flex;">
+            <div class="logo-mark">A</div>
+            <div class="logo-text" style="margin-left:0.75rem;">
+              Apex Academy
+              <span class="logo-sub">Addis Ababa · Est. 2024</span>
+            </div>
+          </a>
+          <p>Apex Academy is a structured English and Mathematics excellence center for Grade 6–12 students in Betel,
+            Addis Ababa. Hybrid learning. Monthly analytics. Measurable results.</p>
+          <div class="accreditation-line" style="margin-top:1.5rem;">
+            <span class="acc-badge">Grade 6–12</span>
+            <span class="acc-badge">Hybrid Learning</span>
+            <span class="acc-badge">Data-Driven</span>
+          </div>
+        </div>
+        <div class="footer-col">
+          <h5>Programs</h5>
+          <ul>
+            <li><a href="#" onclick="showPage('programs')">Grade 6–8 Foundations</a></li>
+            <li><a href="#" onclick="showPage('programs')">Grade 9–10 Exam Prep</a></li>
+            <li><a href="#" onclick="showPage('programs')">Grade 11–12 University Readiness</a></li>
+            <li><a href="#" onclick="showPage('programs')">English Writing Excellence</a></li>
+            <li><a href="#" onclick="showPage('programs')">Online Live Classes</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h5>Academy</h5>
+          <ul>
+            <li><a href="#" onclick="showPage('about')">About Us</a></li>
+            <li><a href="#" onclick="showPage('results')">Results & Methodology</a></li>
+            <li><a href="#" onclick="showPage('assessment')">Free Assessment</a></li>
+            <li><a href="#" onclick="showPage('contact')">Contact</a></li>
+            <li><a href="#login" onclick="showPage('login')">Student Login</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h5>Contact</h5>
+          <ul>
+            <li><a href="#">Betel, Addis Ababa</a></li>
+            <li><a href="#">+251 911 509 960</a></li>
+            <li><a href="#">info@apexacademy.et</a></li>
+            <li><a href="#">@ApexAcademyAddis</a></li>
+            <li><a href="#" onclick="showPage('assessment')" style="color:var(--gold); font-weight:600;">Book Free
+                Assessment →</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <div>© 2024–2025 Apex Academy, Addis Ababa. All rights reserved.</div>
+        <div style="display:flex; gap:1.5rem; flex-wrap:wrap; justify-content:center;">
+          <a href="#">Privacy Policy</a>
+          <a href="#">Terms of Service</a>
+          <a href="#">Sitemap</a>
+        </div>
+      </div>
+    </div>
+    <!-- ══════════════════════════════════════════
+       STUDENT LOGIN PAGE
+    ══════════════════════════════════════════ -->
+    <div id="page-login" class="page-section">
+      <div class="login-container">
+        <div class="hero-glow" style="top: 0; right: 0;"></div>
+        <div class="login-card reveal visible">
+          <div style="text-align: center; margin-bottom: 2rem;">
+            <div class="logo-mark" style="margin: 0 auto 1rem;">A</div>
+            <h2 style="font-size: 1.75rem;">Student Portal</h2>
+            <p>Access your grades, reports, and lessons.</p>
+          </div>
+          <form onsubmit="handleLogin(event)">
+            <div class="form-group" style="margin-bottom: 1.25rem;">
+              <label>Student ID / Email</label>
+              <input type="text" placeholder="AP-2025-001" required
+                style="width: 100%; padding: 0.8rem; border-radius: 8px; border: 1px solid #ddd; outline: none;">
+            </div>
+            <div class="form-group" style="margin-bottom: 1.5rem;">
+              <label>Password</label>
+              <input type="password" placeholder="••••••••" required
+                style="width: 100%; padding: 0.8rem; border-radius: 8px; border: 1px solid #ddd; outline: none;">
+            </div>
+            <button type="submit" class="btn btn-primary btn-lg" style="width: 100%;">Login to Dashboard</button>
+            <p style="text-align: center; font-size: 0.82rem; margin-top: 1.5rem; color: var(--text-muted);">
+              Forgot password? Please contact the office.
+            </p>
+          </form>
+        </div>
+      </div>
+    </div>
+
+    <!-- ══════════════════════════════════════════
+       STUDENT DASHBOARD PAGE
+    ══════════════════════════════════════════ -->
+    <div id="page-dashboard" class="page-section">
+      <div class="dashboard-container">
+        <div class="container">
+          <div class="dashboard-grid">
+            <aside class="dashboard-sidebar">
+              <div class="dash-user-info">
+                <div class="dash-avatar">SA</div>
+                <h3 style="font-size: 1.1rem; color: white; margin-bottom: 0.25rem;">Samuel Assefa</h3>
+                <span style="color: rgba(255,255,255,0.4); font-size: 0.85rem;">ID: AP-2026-001</span>
+              </div>
+              <nav class="dash-nav-list">
+                <button onclick="switchDashTab('overview')" class="dash-nav-link active" id="dash-btn-overview">🏠
+                  Overview</button>
+                <button onclick="switchDashTab('performance')" class="dash-nav-link" id="dash-btn-performance">📊
+                  Grades</button>
+                <button onclick="switchDashTab('reports')" class="dash-nav-link" id="dash-btn-reports">📄
+                  Reports</button>
+                <button onclick="switchDashTab('lessons')" class="dash-nav-link" id="dash-btn-lessons">🎥
+                  Lessons</button>
+                <button onclick="showPage('home')" class="dash-nav-link" style="color: #ff4d4d; margin-top: 1rem;">🚪
+                  Logout</button>
+              </nav>
+            </aside>
+
+            <main class="dashboard-content">
+              <!-- WELCOME BANNER -->
+              <div class="dash-welcome-banner">
+                <span class="eyebrow" style="color: var(--gold); border-color: rgba(200,151,42,0.3);">Apex Academy
+                  Portal</span>
+                <h2>Welcome back, Samuel! 👋</h2>
+                <p>Term 2 · Week 8 · You're in the top 5% of your class.</p>
+              </div>
+
+              <!-- OVERVIEW SECTION -->
+              <div id="dash-section-overview" class="dash-section active">
+                <div class="stat-card-grid">
+                  <div class="stat-card">
+                    <div class="stat-card-icon">📅</div>
+                    <span class="stat-label">Attendance</span>
+                    <div class="stat-val">96%</div>
+                    <div style="height: 4px; background: #eee; border-radius: 10px;">
+                      <div style="width: 96%; height: 100%; background: #22C55E; border-radius: 10px;"></div>
+                    </div>
+                  </div>
+                  <div class="stat-card">
+                    <div class="stat-card-icon">📚</div>
+                    <span class="stat-label">English Grade</span>
+                    <div class="stat-val">88%</div>
+                    <div style="font-size: 0.8rem; color: #22C55E; font-weight: 600;">↑ 4% this month</div>
+                  </div>
+                  <div class="stat-card">
+                    <div class="stat-card-icon">📐</div>
+                    <span class="stat-label">Maths Grade</span>
+                    <div class="stat-val">91%</div>
+                    <div style="font-size: 0.8rem; color: #22C55E; font-weight: 600;">↑ 7% this month</div>
+                  </div>
+                </div>
+
+                <div class="dashboard-table-card">
+                  <h3>Recent Test Results</h3>
+                  <div class="db-table-wrapper">
+                    <table class="db-table">
+                      <thead>
+                        <tr>
+                          <th>Subject</th>
+                          <th>Assessment</th>
+                          <th>Date</th>
+                          <th>Score</th>
+                          <th>Status</th>
+                        </tr>
+                      </thead>
+                      <tbody>
+                        <tr>
+                          <td>English</td>
+                          <td>Essay Structures</td>
+                          <td>Feb 28</td>
+                          <td><strong>92/100</strong></td>
+                          <td><span
+                              style="background: #e6f9ed; color: #25d366; padding: 0.2rem 0.6rem; border-radius: 20px; font-size: 0.75rem; font-weight: 600;">Excellent</span>
+                          </td>
+                        </tr>
+                        <tr>
+                          <td>Mathematics</td>
+                          <td>Trigonometry</td>
+                          <td>Feb 25</td>
+                          <td><strong>89/100</strong></td>
+                          <td><span
+                              style="background: #e6f9ed; color: #25d366; padding: 0.2rem 0.6rem; border-radius: 20px; font-size: 0.75rem; font-weight: 600;">Distinction</span>
+                          </td>
+                        </tr>
+                      </tbody>
+                    </table>
+                  </div>
+                </div>
+              </div>
+
+              <!-- PERFORMANCE SECTION -->
+              <div id="dash-section-performance" class="dash-section">
+                <div class="dashboard-table-card">
+                  <div style="text-align: center; padding: 4rem 2rem;">
+                    <div style="font-size: 4rem; margin-bottom: 1.5rem;">📈</div>
+                    <h2 style="font-size: 1.8rem; color: var(--navy);">Grade Analytics</h2>
+                    <p style="color: var(--text-muted); max-width: 400px; margin: 0 auto 2rem;">Detailed score history
+                      and trajectory charts are being prepared for the Term 2 Finals.</p>
+                    <div
+                      style="display: inline-block; padding: 0.75rem 1.5rem; background: #FFF9E6; color: #D4AF37; border-radius: 12px; font-weight: 700; font-size: 0.85rem; text-transform: uppercase;">
+                      Coming Soon · April 2026</div>
+                  </div>
+                </div>
+              </div>
+
+              <!-- LESSONS SECTION -->
+              <div id="dash-section-lessons" class="dash-section">
+                <div id="lessons-grid"
+                  style="display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 1.5rem;">
+                  <!-- Lessons will be loaded here by JavaScript -->
+                </div>
+              </div>
+
+              <!-- REPORTS SECTION -->
+              <div id="dash-section-reports" class="dash-section">
+                <div class="dashboard-table-card">
+                  <h3 style="margin-bottom: 1.5rem;">Official Monthly Reports</h3>
+                  <div
+                    style="display: flex; align-items: center; justify-content: space-between; padding: 1.25rem; background: #F8FAFC; border-radius: 16px; margin-bottom: 1rem;">
+                    <div style="display: flex; align-items: center; gap: 1rem;">
+                      <div style="font-size: 1.5rem;">📄</div>
+                      <div>
+                        <div style="font-weight: 700; color: var(--navy);">Performance Report — Feb 2026</div>
+                        <div style="font-size: 0.8rem; color: var(--text-muted);">PDF · 1.2 MB · Released: March 2</div>
+                      </div>
+                    </div>
+                    <button class="btn btn-outline small">Download</button>
+                  </div>
+                  <div
+                    style="display: flex; align-items: center; justify-content: space-between; padding: 1.25rem; background: #F8FAFC; border-radius: 16px;">
+                    <div style="display: flex; align-items: center; gap: 1rem;">
+                      <div style="font-size: 1.5rem;">📄</div>
+                      <div>
+                        <div style="font-weight: 700; color: var(--navy);">Academic Overview — Jan 2025</div>
+                        <div style="font-size: 0.8rem; color: var(--text-muted);">PDF · 1.1 MB · Released: Feb 1</div>
+                      </div>
+                    </div>
+                    <button class="btn btn-outline small">Download</button>
+                  </div>
+                </div>
+              </div>
+            </main>
+          </div>
+        </div>
+      </div>
+    </div>
+
+  </footer>
+
+  <!-- ══════════════════════════════════════════
+     JAVASCRIPT
+══════════════════════════════════════════ -->
+  <script>
+    // Page routing
+    function showPage(page) {
+      document.querySelectorAll('.page-section').forEach(s => s.classList.remove('active'));
+      const target = document.getElementById('page-' + page);
+      if (target) {
+        target.classList.add('active');
+        window.scrollTo({ top: 0, behavior: 'smooth' });
+      }
+      // Update nav active state
+      document.querySelectorAll('nav ul li a').forEach(a => a.classList.remove('active'));
+      const navEl = document.getElementById('nav-' + page);
+      if (navEl) navEl.classList.add('active');
+
+      // Auto-close mobile menu (mobile/tablet only)
+      const menu = document.querySelector('.nav-menu');
+      if (window.innerWidth <= 992) {
+        menu.style.display = 'none';
+        document.body.style.overflow = 'auto';
+      }
+    }
+
+    // FAQ toggle
+    function toggleFaq(btn) {
+      const answer = btn.nextElementSibling;
+      const isOpen = answer.classList.contains('open');
+      // Close all
+      document.querySelectorAll('.faq-answer').forEach(a => a.classList.remove('open'));
+      document.querySelectorAll('.faq-question').forEach(b => b.classList.remove('active'));
+      if (!isOpen) {
+        answer.classList.add('open');
+        btn.classList.add('active');
+      }
+    }
+
+    // Mobile menu
+    function toggleMenu() {
+      const menu = document.querySelector('.nav-menu');
+      const isVisible = menu.style.display === 'flex';
+      menu.style.display = isVisible ? 'none' : 'flex';
+      // Prevent scrolling when menu is open
+      document.body.style.overflow = isVisible ? 'auto' : 'hidden';
+    }
+
+    // Scroll reveal
+    const revealObserver = new IntersectionObserver((entries) => {
+      entries.forEach(e => { if (e.isIntersecting) { e.target.classList.add('visible'); } });
+    }, { threshold: 0.1 });
+    document.querySelectorAll('.reveal').forEach(el => revealObserver.observe(el));
+
+    // Form Handling with Formspree
+    async function handleFormSubmission(event, formType) {
+      event.preventDefault();
+      const form = event.target;
+      const btn = form.querySelector('button[type="submit"]')
+        || form.querySelector('.btn-primary');
+
+      // Collect all form field values
+      const data = Object.fromEntries(new FormData(form));
+
+      // Show loading state on button
+      if (btn) {
+        btn.disabled = true;
+        btn.textContent = 'Sending...';
+      }
+
+      try {
+        // ★ PASTE YOUR APPS SCRIPT URL BELOW ★
+        const APPS_SCRIPT_URL = 'https://script.google.com/macros/s/AKfycbwNcXZTE_i4R_XCX-_mxKZYLbsZnDD1XB93YqKPEasyjm7TRvH0cLhGsiA2q6L8O16qZQ/exec';
+
+        await fetch(APPS_SCRIPT_URL, {
+          method: 'POST',
+          mode: 'no-cors',
+          headers: { 'Content-Type': 'application/json' },
+          body: JSON.stringify(data)
+        });
+
+        // Show success message inside the form
+        form.innerHTML = `
+          <div style="text-align:center; padding: 2.5rem;">
+            <div style="font-size:3rem; margin-bottom:1rem;">✅</div>
+            <h3 style="color:var(--gold); font-family:'Cormorant Garamond',serif; 
+                       font-size:1.8rem; margin-bottom:0.75rem;">
+              Booking Received!
+            </h3>
+            <p style="color:rgba(255,255,255,0.7); line-height:1.8; font-size:0.95rem;">
+              Thank you, <strong style="color:var(--white);">${data.parent_name || ''}</strong>!
+              <br><br>
+              We will call you at <strong style="color:var(--gold);">${data.phone || 'your number'}</strong> 
+              within 24 hours to confirm your free assessment date.
+              <br><br>
+              Check your email for a confirmation message from Apex Academy.
+            </p>
+          </div>
+        `;
+
+      } catch (err) {
+        // If something goes wrong, show fallback
+        if (btn) {
+          btn.disabled = false;
+          btn.textContent = 'Submit Booking Request →';
+        }
+        alert('Something went wrong. Please call us directly at +251 911509960/+251912336242');
+        console.error('Submission error:', err);
+      }
+    }
+
+    // Mock Login Function
+    function handleLogin(event) {
+      event.preventDefault();
+      const button = event.target.querySelector('button');
+      button.innerHTML = 'Connecting...';
+
+      // Simulate network delay
+      setTimeout(() => {
+        showPage('dashboard');
+        button.innerHTML = 'Login to Dashboard';
+      }, 1200);
+    }
+
+    // Dashboard Tab Switching
+    function switchDashTab(tab) {
+      // Update nav buttons
+      document.querySelectorAll('.dash-nav-link').forEach(btn => btn.classList.remove('active'));
+      const activeBtn = document.getElementById('dash-btn-' + tab);
+      if (activeBtn) activeBtn.classList.add('active');
+
+      // Update sections
+      document.querySelectorAll('.dash-section').forEach(sec => sec.classList.remove('active'));
+      const activeSec = document.getElementById('dash-section-' + tab);
+      if (activeSec) activeSec.classList.add('active');
+
+      // Render lessons if needed
+      if (tab === 'lessons') renderLessons();
+
+      // Scroll to top of content area on mobile to show the result
+      if (window.innerWidth <= 992) {
+        window.scrollTo({
+          top: document.querySelector('.dashboard-content').offsetTop - 150,
+          behavior: 'smooth'
+        });
+      }
+    }
+
+    // --- DYNAMIC LESSON SYSTEM ---
+    // TO ADD A NEW LESSON: Just add a new line to this list below!
+    const lessonsData = [
+      {
+        title: "English: Persuasive Writing",
+        recorded: "March 1, 2026",
+        duration: "45 mins",
+        url: "#" // Replace with your YouTube/Drive link
+      },
+      {
+        title: "Maths: Limits & Derivatives",
+        recorded: "Feb 26, 2026",
+        duration: "52 mins",
+        url: "#"
+      }
+    ];
+
+    function renderLessons() {
+      const grid = document.getElementById('lessons-grid');
+      if (!grid) return;
+
+      grid.innerHTML = lessonsData.map(lesson => `
+        <div class="video-card" onclick="if('${lesson.url}' !== '#') window.open('${lesson.url}', '_blank')">
+          <div class="play-btn">▶</div>
+          <div style="position: absolute; bottom: 0; left: 0; right: 0; padding: 1.5rem; background: linear-gradient(transparent, rgba(0,0,0,0.9));">
+            <div style="color: var(--white); font-size: 1rem; font-weight: 700; margin-bottom: 0.25rem;">
+              ${lesson.title}
+            </div>
+            <div style="color: rgba(255,255,255,0.6); font-size: 0.8rem;">
+              Recorded: ${lesson.recorded} · ${lesson.duration}
+            </div>
+          </div>
+        </div>
+      `).join('');
+    }
+
+    // Call on login or refresh if already in dash
+    document.addEventListener('DOMContentLoaded', () => {
+      // reveal observer already setup above
+    });
+  </script>
+
+  <!-- WHATSAPP FLOAT -->
+  <a href="https://wa.me/251911509960?text=Hello%20Apex%20Academy!%20I%20would%20like%20to%20inquire%20about..."
+    class="wa-float" target="_blank" aria-label="Chat on WhatsApp">
+    <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor">
+      <path
+        d="M12.031 6.172c-3.181 0-5.767 2.586-5.768 5.766-.001 1.298.38 2.27 1.019 3.287l-.582 2.128 2.182-.573c.978.58 1.911.928 3.145.929 3.178 0 5.767-2.587 5.768-5.766.001-3.187-2.575-5.771-5.764-5.771zm3.392 8.244c-.144.405-.837.774-1.17.824-.299.045-.677.063-1.092-.069-.252-.08-.575-.187-.988-.365-1.739-.751-2.874-2.502-2.961-2.617-.087-.116-.708-.94-.708-1.793 0-.852.448-1.271.607-1.442.159-.171.347-.214.463-.214.116 0 .231.006.332.012.109.006.253-.041.397.306.145.348.491 1.2.534 1.288.043.087.072.188.014.304-.058.116-.087.188-.173.289l-.26.304c-.087.086-.177.18-.076.354.101.174.449.741.964 1.201.662.591 1.221.774 1.394.86.174.088.275.073.377-.043.101-.116.434-.506.549-.68.116-.174.231-.145.39-.086.158.058 1.012.477 1.186.564.173.087.289.129.332.202.043.073.043.423-.101.824z">
+      </path>
+      <path
+        d="M12.036 3c-4.956 0-8.989 4.026-8.992 8.986-.002 1.735.497 3.422 1.44 4.888l-1.484 5.426 5.553-1.456c1.379.754 2.924 1.152 4.482 1.153h.003c4.954 0 8.987-4.025 8.99-8.986.002-4.966-4.028-8.991-8.992-8.991zm0 16.416c-1.521 0-3.012-.408-4.312-1.179l-.309-.183-3.204.84.855-3.124-.2-.319c-.848-1.355-1.296-2.927-1.295-4.502.003-4.148 3.376-7.521 7.527-7.521 2.011 0 3.899.782 5.318 2.199 1.419 1.417 2.199 3.303 2.197 5.32-.003 4.15-3.378 7.525-7.528 7.526z">
+      </path>
+    </svg>
+    <span class="wa-tooltip">Chat with us on WhatsApp</span>
+  </a>
+
+</body>
+
+</html>
